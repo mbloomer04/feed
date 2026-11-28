@@ -2067,6 +2067,16 @@
       "siteUrl": "https://www.gov.uk/government/organisations/department-of-health-and-social-care",
       "articles": [
         {
+          "id": "https://www.gov.uk/government/news/pharmacy-shake-up-to-save-patients-repeat-trips-for-medicines",
+          "author": null,
+          "description": "Everyday fix for patients as pharmacists able to supply alternative strength or form of medicine if stocks are short",
+          "link": "https://www.gov.uk/government/news/pharmacy-shake-up-to-save-patients-repeat-trips-for-medicines",
+          "publishedOn": "2026-11-28T06:00:02.000Z",
+          "wordCount": 2695,
+          "title": "Pharmacy shake-up to save patients repeat trips for medicines",
+          "imageUrl": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png"
+        },
+        {
           "id": "https://www.gov.uk/government/publications/medicines-eligible-for-northern-ireland-mhra-authorised-route",
           "author": null,
           "description": "Sets out medicines that can be moved to Northern Ireland to meet patient need.",
@@ -2244,6 +2254,16 @@
           "publishedOn": "2026-11-24T12:04:17.000Z",
           "wordCount": 670,
           "title": "Official Statistics: Adult social care provider statistics, England: quarterly update to November 2027",
+          "imageUrl": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png"
+        },
+        {
+          "id": "https://www.gov.uk/government/publications/dhsc-annual-report-and-accounts-2025-to-2026",
+          "author": null,
+          "description": "How the Department of Health and Social Care has funded its activities and used its resources during the financial year 2025 to 2026.",
+          "link": "https://www.gov.uk/government/publications/dhsc-annual-report-and-accounts-2025-to-2026",
+          "publishedOn": "2026-11-24T11:19:35.000Z",
+          "wordCount": 1193,
+          "title": "Corporate report: DHSC annual report and accounts: 2025 to 2026",
           "imageUrl": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png"
         },
         {
@@ -2844,16 +2864,6 @@
           "publishedOn": "2026-10-30T09:26:24.000Z",
           "wordCount": 779,
           "title": "Official Statistics: Adult social care client level data, England: quarterly update to June 2026",
-          "imageUrl": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png"
-        },
-        {
-          "id": "https://www.gov.uk/government/news/government-steps-up-action-on-breast-cancer",
-          "author": null,
-          "description": "More than 1,000 people join trial testing shorter radiotherapy treatment, potentially saving patients 10 hospital trips.",
-          "link": "https://www.gov.uk/government/news/government-steps-up-action-on-breast-cancer",
-          "publishedOn": "2026-10-30T00:15:05.000Z",
-          "wordCount": 3486,
-          "title": "Government steps up action on breast cancer",
           "imageUrl": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png"
         }
       ]
