@@ -2,10 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://mbloomer04.github.io/feed/index.html</id>
     <title>Industry Feed</title>
-    <updated>2026-11-30T01:43:06.807Z</updated>
+    <updated>2026-11-30T10:50:57.595Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://mbloomer04.github.io/feed/index.html"/>
     <link rel="self" href="https://mbloomer04.github.io/feed/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[Enabling pharmacist flexibilities when dispensing medicines]]></title>
+        <id>https://www.gov.uk/government/consultations/enabling-pharmacist-flexibilities-when-dispensing-medicines</id>
+        <link href="https://www.gov.uk/government/consultations/enabling-pharmacist-flexibilities-when-dispensing-medicines"/>
+        <updated>2026-11-30T09:30:00.000Z</updated>
+        <summary type="html"><![CDATA[This consultation seeks views on proposals to enable pharmacist flexibilities when dispensing medicines.]]></summary>
+        <author>
+            <name>Department of Health and Social Care - Activity on GOV.UK</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[NHS rolls out world-first blood testing for ‘mystery’ cancers]]></title>
         <id>https://www.england.nhs.uk/?p=296182</id>
