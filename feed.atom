@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://mbloomer04.github.io/feed/index.html</id>
     <title>Industry Feed</title>
-    <updated>2026-11-30T10:50:57.595Z</updated>
+    <updated>2026-11-30T23:50:21.025Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://mbloomer04.github.io/feed/index.html"/>
     <link rel="self" href="https://mbloomer04.github.io/feed/feed.atom"/>
@@ -152,6 +152,16 @@
         <link href="https://www.gov.uk/government/speeches/minister-smyth-speech-at-the-nhs-alliance-autumn-conference"/>
         <updated>2026-11-26T13:53:23.000Z</updated>
         <summary type="html"><![CDATA[The Minister of State for Health made a speech at the NHS Alliance Autumn conference, the theme of which was Turning Ambition Into Action.]]></summary>
+        <author>
+            <name>Department of Health and Social Care - Activity on GOV.UK</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Improving accountability in NHS to win public trust]]></title>
+        <id>https://www.gov.uk/government/speeches/improving-accountability-in-nhs-to-win-public-trust</id>
+        <link href="https://www.gov.uk/government/speeches/improving-accountability-in-nhs-to-win-public-trust"/>
+        <updated>2026-11-26T13:53:00.000Z</updated>
+        <summary type="html"><![CDATA[The Minister of State for Health spoke about turning ambition into action at the NHS Alliance autumn conference.]]></summary>
         <author>
             <name>Department of Health and Social Care - Activity on GOV.UK</name>
         </author>
@@ -1117,16 +1127,6 @@
         <summary type="html"><![CDATA[125 more NHS scanners and AI technology are helping deliver a million extra scans each year, supporting earlier cancer diagnosis and faster treatment.]]></summary>
         <author>
             <name>Department of Health and Social Care - Activity on GOV.UK</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[New NHS system to help doctors spot deteriorating children faster in emergency departments]]></title>
-        <id>https://www.england.nhs.uk/?p=294971</id>
-        <link href="https://www.england.nhs.uk/2026/11/new-nhs-system-to-help-doctors-spot-deteriorating-children-faster-in-emergency-departments/"/>
-        <updated>2026-11-01T00:01:15.000Z</updated>
-        <summary type="html"><![CDATA[The NHS is rolling out an innovative early warning system for doctors and nurses in emergency departments (ED), to help spot and treat deteriorating child patients, faster. The National Paediatric Early Warning System (PEWS) will be introduced in emergency departments from this winter, giving staff a clear, consistent way to track signs that a child’s […]]]></summary>
-        <author>
-            <name>jboshell</name>
         </author>
     </entry>
     <entry>
