@@ -2,10 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://mbloomer04.github.io/feed/index.html</id>
     <title>Industry Feed</title>
-    <updated>2026-11-29T19:44:58.001Z</updated>
+    <updated>2026-11-30T01:43:06.807Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://mbloomer04.github.io/feed/index.html"/>
     <link rel="self" href="https://mbloomer04.github.io/feed/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[NHS rolls out world-first blood testing for ‘mystery’ cancers]]></title>
+        <id>https://www.england.nhs.uk/?p=296182</id>
+        <link href="https://www.england.nhs.uk/2026/11/nhs-rolls-out-world-first-blood-testing-mystery-cancers/"/>
+        <updated>2026-11-30T00:01:03.000Z</updated>
+        <summary type="html"><![CDATA[Thousands of patients with cancers where the origin of the disease is unknown could benefit from a new genomic blood test to guide their treatment, as part of a world-first NHS programme. The new test can give doctors vital clues about where a patient’s cancer first began and uncover genetic changes that could help match […]]]></summary>
+        <author>
+            <name>Tom W</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Pharmacy shake-up to save patients repeat trips for medicines]]></title>
         <id>https://www.gov.uk/government/news/pharmacy-shake-up-to-save-patients-repeat-trips-for-medicines</id>
