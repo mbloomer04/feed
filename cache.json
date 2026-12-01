@@ -1950,6 +1950,16 @@
       "siteUrl": "https://www.england.nhs.uk",
       "articles": [
         {
+          "id": "https://www.england.nhs.uk/?p=296324",
+          "author": "jboshell",
+          "description": "Thousands of patients living with ‘hidden’ HIV or hepatitis have been identified and offered potentially life-saving treatment, thanks to a major new NHS programme to screen anyone having a routine blood test in A&E. New NHS data published today shows nearly 17,500 new cases of HIV and hepatitis B or C have been found in […]",
+          "link": "https://www.england.nhs.uk/2026/12/nhs-aes-screen-20-million-blood-tests-to-uncover-thousands-of-hidden-hiv-and-hepatitis-cases/",
+          "publishedOn": "2026-12-01T00:01:34.000Z",
+          "wordCount": null,
+          "title": "NHS A&Es screen 20 million blood tests to uncover thousands of ‘hidden’ HIV and hepatitis cases",
+          "imageUrl": null
+        },
+        {
           "id": "https://www.england.nhs.uk/?p=296182",
           "author": "Tom W",
           "description": "Thousands of patients with cancers where the origin of the disease is unknown could benefit from a new genomic blood test to guide their treatment, as part of a world-first NHS programme. The new test can give doctors vital clues about where a patient’s cancer first began and uncover genetic changes that could help match […]",
@@ -2046,6 +2056,26 @@
       "feedUrl": "http://www.dh.gov.uk/en/Rss/Rss?Feed=DH_076655",
       "siteUrl": "https://www.gov.uk/government/organisations/department-of-health-and-social-care",
       "articles": [
+        {
+          "id": "https://www.gov.uk/guidance/clinical-guidelines-for-alcohol-treatment",
+          "author": null,
+          "description": "UK clinical guidelines recommending interventions for people with harmful patterns of drinking and alcohol dependence, supporting and promoting good practice.",
+          "link": "https://www.gov.uk/guidance/clinical-guidelines-for-alcohol-treatment",
+          "publishedOn": "2026-12-01T10:28:04.000Z",
+          "wordCount": 2045,
+          "title": "Clinical guidelines for alcohol treatment",
+          "imageUrl": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png"
+        },
+        {
+          "id": "https://www.gov.uk/guidance/clinical-guidelines-for-alcohol-treatment/8-harm-reduction",
+          "author": null,
+          "description": "How to deliver interventions to reduce health and social harms associated with a person's alcohol use. This includes assessing, planning and monitoring gradual alcohol reduction, and providing alcohol harm reduction advice across healthcare settings.",
+          "link": "https://www.gov.uk/guidance/clinical-guidelines-for-alcohol-treatment/8-harm-reduction",
+          "publishedOn": "2026-12-01T10:28:04.000Z",
+          "wordCount": 10286,
+          "title": "8. Harm reduction",
+          "imageUrl": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png"
+        },
         {
           "id": "https://www.gov.uk/government/consultations/enabling-pharmacist-flexibilities-when-dispensing-medicines",
           "author": null,

@@ -2,10 +2,40 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://mbloomer04.github.io/feed/index.html</id>
     <title>Industry Feed</title>
-    <updated>2026-11-30T23:50:21.025Z</updated>
+    <updated>2026-12-01T13:20:57.625Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://mbloomer04.github.io/feed/index.html"/>
     <link rel="self" href="https://mbloomer04.github.io/feed/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[Clinical guidelines for alcohol treatment]]></title>
+        <id>https://www.gov.uk/guidance/clinical-guidelines-for-alcohol-treatment</id>
+        <link href="https://www.gov.uk/guidance/clinical-guidelines-for-alcohol-treatment"/>
+        <updated>2026-12-01T10:28:04.000Z</updated>
+        <summary type="html"><![CDATA[UK clinical guidelines recommending interventions for people with harmful patterns of drinking and alcohol dependence, supporting and promoting good practice.]]></summary>
+        <author>
+            <name>Department of Health and Social Care - Activity on GOV.UK</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[8. Harm reduction]]></title>
+        <id>https://www.gov.uk/guidance/clinical-guidelines-for-alcohol-treatment/8-harm-reduction</id>
+        <link href="https://www.gov.uk/guidance/clinical-guidelines-for-alcohol-treatment/8-harm-reduction"/>
+        <updated>2026-12-01T10:28:04.000Z</updated>
+        <summary type="html"><![CDATA[How to deliver interventions to reduce health and social harms associated with a person's alcohol use. This includes assessing, planning and monitoring gradual alcohol reduction, and providing alcohol harm reduction advice across healthcare settings.]]></summary>
+        <author>
+            <name>Department of Health and Social Care - Activity on GOV.UK</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[NHS A&Es screen 20 million blood tests to uncover thousands of ‘hidden’ HIV and hepatitis cases]]></title>
+        <id>https://www.england.nhs.uk/?p=296324</id>
+        <link href="https://www.england.nhs.uk/2026/12/nhs-aes-screen-20-million-blood-tests-to-uncover-thousands-of-hidden-hiv-and-hepatitis-cases/"/>
+        <updated>2026-12-01T00:01:34.000Z</updated>
+        <summary type="html"><![CDATA[Thousands of patients living with ‘hidden’ HIV or hepatitis have been identified and offered potentially life-saving treatment, thanks to a major new NHS programme to screen anyone having a routine blood test in A&E. New NHS data published today shows nearly 17,500 new cases of HIV and hepatitis B or C have been found in […]]]></summary>
+        <author>
+            <name>jboshell</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Enabling pharmacist flexibilities when dispensing medicines]]></title>
         <id>https://www.gov.uk/government/consultations/enabling-pharmacist-flexibilities-when-dispensing-medicines</id>
