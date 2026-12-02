@@ -2,10 +2,30 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://mbloomer04.github.io/feed/index.html</id>
     <title>Industry Feed</title>
-    <updated>2026-12-01T13:20:57.625Z</updated>
+    <updated>2026-12-02T12:04:41.907Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://mbloomer04.github.io/feed/index.html"/>
     <link rel="self" href="https://mbloomer04.github.io/feed/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[New rules to tackle medical device shortages]]></title>
+        <id>https://www.gov.uk/government/news/new-rules-to-tackle-medical-device-shortages</id>
+        <link href="https://www.gov.uk/government/news/new-rules-to-tackle-medical-device-shortages"/>
+        <updated>2026-12-02T11:30:24.000Z</updated>
+        <summary type="html"><![CDATA[The government is seeking views on plans to require manufacturers to give earlier warning of medical device shortages in Great Britain to help protect patients.]]></summary>
+        <author>
+            <name>Department of Health and Social Care - Activity on GOV.UK</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Mandatory supply disruption reporting for medical devices]]></title>
+        <id>https://www.gov.uk/government/consultations/mandatory-supply-disruption-reporting-for-medical-devices</id>
+        <link href="https://www.gov.uk/government/consultations/mandatory-supply-disruption-reporting-for-medical-devices"/>
+        <updated>2026-12-02T10:00:00.000Z</updated>
+        <summary type="html"><![CDATA[We are seeking views on reporting medical device supply disruption.]]></summary>
+        <author>
+            <name>Department of Health and Social Care - Activity on GOV.UK</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Clinical guidelines for alcohol treatment]]></title>
         <id>https://www.gov.uk/guidance/clinical-guidelines-for-alcohol-treatment</id>
