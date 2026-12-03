@@ -6,6 +6,36 @@
       "siteUrl": "https://digital.nhs.uk/",
       "articles": [
         {
+          "id": "4e18c8e0-b308-4123-a26c-899c0a315b93",
+          "author": "enquiries@nhsdigital.nhs.uk (NHS Digital)",
+          "description": "Severity: Medium\n Mitel has provided configuration guidance and hardening scripts to reduce exposure while updates are prepared\n Mitel has provided configuration guidance and hardening scripts to reduce exposure while updates are prepared\n Updated: 03 Dec 2026",
+          "link": "https://digital.nhs.uk/cyber-alerts/2026/cc-4908",
+          "publishedOn": "2026-12-03T14:02:00.000Z",
+          "wordCount": null,
+          "title": "CC-4908 - Active Exploitation of Vulnerabilities in Mitel MiCollab and MiVoice Business Solution Virtual Instance",
+          "imageUrl": null
+        },
+        {
+          "id": "6ce74848-ed3e-495f-9c82-04eeac6f6c7b",
+          "author": "enquiries@nhsdigital.nhs.uk (NHS Digital)",
+          "description": "Severity: Medium\n Successful exploitation could allow an attacker to execute arbitrary scripts, obtain credentials, or impersonate a server in NextGen Healthcare Mirth Connect, Open Integration Engine, and Innovar Healthcare BridgeLink products\n Successful exploitation could allow an attacker to execute arbitrary scripts, obtain credentials, or impersonate a server in NextGen Healthcare Mirth Connect, Open Integration Engine, and Innovar Healthcare BridgeLink products\n Updated: 02 Dec 2026",
+          "link": "https://digital.nhs.uk/cyber-alerts/2026/cc-4907",
+          "publishedOn": "2026-12-02T15:37:00.000Z",
+          "wordCount": null,
+          "title": "CC-4907 - NextGen Healthcare Mirth Connect Vulnerabilities",
+          "imageUrl": null
+        },
+        {
+          "id": "13632cc2-fd8a-44e1-bb9e-b354e608c320",
+          "author": "enquiries@nhsdigital.nhs.uk (NHS Digital)",
+          "description": "Severity: Medium\n Successful exploitation of CVE-2026-125812 could allow an unauthenticated remote attacker to execute arbitrary PHP code on the affected server\n Successful exploitation of CVE-2026-125812 could allow an unauthenticated remote attacker to execute arbitrary PHP code on the affected server\n Updated: 02 Dec 2026",
+          "link": "https://digital.nhs.uk/cyber-alerts/2026/cc-4906",
+          "publishedOn": "2026-12-02T15:20:00.000Z",
+          "wordCount": null,
+          "title": "CC-4906 - Critical Vulnerability in WordPress WP Rocket Plugin Under Active Exploitation",
+          "imageUrl": null
+        },
+        {
           "id": "93034134-2b41-4c63-9608-e617ae36488c",
           "author": "enquiries@nhsdigital.nhs.uk (NHS Digital)",
           "description": "Severity: Medium\n Successful exploitation of CVE-2026-136716 could allow a remote attacker to bypass authentication\n Successful exploitation of CVE-2026-136716 could allow a remote attacker to bypass authentication\n Updated: 26 Nov 2026",
@@ -1950,6 +1980,16 @@
       "siteUrl": "https://www.england.nhs.uk",
       "articles": [
         {
+          "id": "https://www.england.nhs.uk/?p=296451",
+          "author": "jboshell",
+          "description": "The NHS is managing a record-breaking flu wave, with England’s top doctor urging those eligible to get vaccinated as cases continue to rise. Figures published today show an average of 3,834 patients were in hospital beds with flu every day last week – the highest level ever recorded for this time of year and sixth […]",
+          "link": "https://www.england.nhs.uk/2026/12/early-flu-surge-sees-record-cases-as-nhs-urges-people-to-get-vaccinated/",
+          "publishedOn": "2026-12-03T10:16:55.000Z",
+          "wordCount": null,
+          "title": "Early flu surge sees record cases as NHS urges people to get vaccinated",
+          "imageUrl": null
+        },
+        {
           "id": "https://www.england.nhs.uk/?p=296324",
           "author": "jboshell",
           "description": "Thousands of patients living with ‘hidden’ HIV or hepatitis have been identified and offered potentially life-saving treatment, thanks to a major new NHS programme to screen anyone having a routine blood test in A&E. New NHS data published today shows nearly 17,500 new cases of HIV and hepatitis B or C have been found in […]",
@@ -2056,6 +2096,86 @@
       "feedUrl": "http://www.dh.gov.uk/en/Rss/Rss?Feed=DH_076655",
       "siteUrl": "https://www.gov.uk/government/organisations/department-of-health-and-social-care",
       "articles": [
+        {
+          "id": "https://www.gov.uk/government/consultations/reconsultation-on-reforming-the-general-medical-councils-legislative-framework",
+          "author": null,
+          "description": "Seeks views on specific provisions in the revised draft General Medical Council Order.",
+          "link": "https://www.gov.uk/government/consultations/reconsultation-on-reforming-the-general-medical-councils-legislative-framework",
+          "publishedOn": "2026-12-03T15:00:22.000Z",
+          "wordCount": 967,
+          "title": "Reconsultation on reforming the General Medical Council's legislative framework",
+          "imageUrl": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png"
+        },
+        {
+          "id": "https://www.gov.uk/government/news/more-help-for-people-sleeping-rough",
+          "author": null,
+          "description": "Drug and alcohol treatment alongside housing support as part of Prime Minister pledge",
+          "link": "https://www.gov.uk/government/news/more-help-for-people-sleeping-rough",
+          "publishedOn": "2026-12-03T11:02:03.000Z",
+          "wordCount": 3426,
+          "title": "More help for people sleeping rough",
+          "imageUrl": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png"
+        },
+        {
+          "id": "https://www.gov.uk/government/statistics/adult-social-care-provider-statistics-england-quarterly-update-to-november-2026",
+          "author": null,
+          "description": "Official statistics on the number of people receiving adult social care services, and information on adult social care settings.",
+          "link": "https://www.gov.uk/government/statistics/adult-social-care-provider-statistics-england-quarterly-update-to-november-2026",
+          "publishedOn": "2026-12-03T09:30:06.000Z",
+          "wordCount": 1061,
+          "title": "Official Statistics: Adult social care provider statistics, England: quarterly update to November 2026",
+          "imageUrl": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png"
+        },
+        {
+          "id": "https://www.gov.uk/government/statistics/abortion-statistics-for-england-and-wales-2023",
+          "author": null,
+          "description": "Statistics and commentary on abortions carried out in 2023.",
+          "link": "https://www.gov.uk/government/statistics/abortion-statistics-for-england-and-wales-2023",
+          "publishedOn": "2026-12-03T09:30:06.000Z",
+          "wordCount": 1084,
+          "title": "Accredited official statistics: Abortion statistics for England and Wales: 2023",
+          "imageUrl": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png"
+        },
+        {
+          "id": "https://www.gov.uk/government/statistics/abortion-statistics-for-england-and-wales-2024",
+          "author": null,
+          "description": "Statistics and commentary on abortions carried out in 2024.",
+          "link": "https://www.gov.uk/government/statistics/abortion-statistics-for-england-and-wales-2024",
+          "publishedOn": "2026-12-03T09:30:04.000Z",
+          "wordCount": 1000,
+          "title": "Accredited official statistics: Abortion statistics for England and Wales: 2024",
+          "imageUrl": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png"
+        },
+        {
+          "id": "https://www.gov.uk/government/publications/event-healthcare-standard",
+          "author": null,
+          "description": "Guidance to help event organisers and medical providers plan safe, proportionate healthcare based on an event’s size, nature and risks.",
+          "link": "https://www.gov.uk/government/publications/event-healthcare-standard",
+          "publishedOn": "2026-12-03T09:30:02.000Z",
+          "wordCount": 1041,
+          "title": "Guidance: Event healthcare standard",
+          "imageUrl": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png"
+        },
+        {
+          "id": "https://www.gov.uk/government/news/flu-hospitalisations-almost-double",
+          "author": null,
+          "description": "Flu hospital admissions up nearly 80% in a week as NHS prepares for winter pressures",
+          "link": "https://www.gov.uk/government/news/flu-hospitalisations-almost-double",
+          "publishedOn": "2026-12-02T22:30:02.000Z",
+          "wordCount": 2270,
+          "title": "Flu hospitalisations almost double",
+          "imageUrl": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png"
+        },
+        {
+          "id": "https://www.gov.uk/government/publications/pandemic-preparedness-prevention-and-response-health-and-care-research-and-development-framework",
+          "author": null,
+          "description": "UK government’s approach to research funding for new, emerging and escalating infectious disease threats.",
+          "link": "https://www.gov.uk/government/publications/pandemic-preparedness-prevention-and-response-health-and-care-research-and-development-framework",
+          "publishedOn": "2026-12-02T17:18:55.000Z",
+          "wordCount": 975,
+          "title": "Guidance: Pandemic preparedness, prevention and response: health and care research and development framework",
+          "imageUrl": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png"
+        },
         {
           "id": "https://www.gov.uk/government/news/new-rules-to-tackle-medical-device-shortages",
           "author": null,
@@ -2814,36 +2934,6 @@
           "publishedOn": "2026-11-04T08:34:30.000Z",
           "wordCount": 4317,
           "title": "New NHS blood test trial to help spot cancers earlier",
-          "imageUrl": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png"
-        },
-        {
-          "id": "https://www.gov.uk/guidance/digital-social-care-records-how-to-get-more-from-your-system",
-          "author": null,
-          "description": "Help for adult social care providers to get the most out of their digital social care records (DSCRs).",
-          "link": "https://www.gov.uk/guidance/digital-social-care-records-how-to-get-more-from-your-system",
-          "publishedOn": "2026-11-03T15:37:02.000Z",
-          "wordCount": 2962,
-          "title": "Digital social care records: how to get more from your system",
-          "imageUrl": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png"
-        },
-        {
-          "id": "https://www.gov.uk/government/publications/nhs-injury-costs-recovery-scheme-april-2026-to-march-2027",
-          "author": null,
-          "description": "Data on the funds collected by the Compensation Recovery Unit and funds paid to the NHS.",
-          "link": "https://www.gov.uk/government/publications/nhs-injury-costs-recovery-scheme-april-2026-to-march-2027",
-          "publishedOn": "2026-11-03T11:50:57.000Z",
-          "wordCount": 988,
-          "title": "Transparency data: NHS injury costs recovery scheme: April 2026 to March 2027",
-          "imageUrl": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png"
-        },
-        {
-          "id": "https://www.gov.uk/government/news/one-million-more-scans-to-help-catch-cancer-sooner",
-          "author": null,
-          "description": "125 more NHS scanners and AI technology are helping deliver a million extra scans each year, supporting earlier cancer diagnosis and faster treatment.",
-          "link": "https://www.gov.uk/government/news/one-million-more-scans-to-help-catch-cancer-sooner",
-          "publishedOn": "2026-11-03T00:05:07.000Z",
-          "wordCount": 2397,
-          "title": "One million more scans to help catch cancer sooner",
           "imageUrl": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png"
         }
       ]
