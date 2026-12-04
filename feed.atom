@@ -2,10 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://mbloomer04.github.io/feed/index.html</id>
     <title>Industry Feed</title>
-    <updated>2026-12-04T08:47:45.609Z</updated>
+    <updated>2026-12-04T17:34:56.268Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://mbloomer04.github.io/feed/index.html"/>
     <link rel="self" href="https://mbloomer04.github.io/feed/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[Policy paper: UK 5-year action plan for AMR: year 2 progress report]]></title>
+        <id>https://www.gov.uk/government/publications/uk-5-year-action-plan-for-amr-year-2-progress-report</id>
+        <link href="https://www.gov.uk/government/publications/uk-5-year-action-plan-for-amr-year-2-progress-report"/>
+        <updated>2026-12-04T10:00:01.000Z</updated>
+        <summary type="html"><![CDATA[This report provides an update on activities during the second year of the UK 5-year national action plan for antimicrobial resistance 2024 to 2029.]]></summary>
+        <author>
+            <name>Department of Health and Social Care - Activity on GOV.UK</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Reconsultation on reforming the General Medical Council's legislative framework]]></title>
         <id>https://www.gov.uk/government/consultations/reconsultation-on-reforming-the-general-medical-councils-legislative-framework</id>
