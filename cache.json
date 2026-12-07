@@ -6,6 +6,16 @@
       "siteUrl": "https://digital.nhs.uk/",
       "articles": [
         {
+          "id": "2efa8685-67e9-46df-aed3-a796e8708b21",
+          "author": "enquiries@nhsdigital.nhs.uk (NHS Digital)",
+          "description": "Severity: Medium\n Successful exploitation of CVE-2026-145693 could allow an unauthenticated remote attacker to execute arbitrary JavaScript within an affected user's browser session\n Successful exploitation of CVE-2026-145693 could allow an unauthenticated remote attacker to execute arbitrary JavaScript within an affected user's browser session\n Updated: 07 Dec 2026",
+          "link": "https://digital.nhs.uk/cyber-alerts/2026/cc-4909",
+          "publishedOn": "2026-12-07T14:11:00.000Z",
+          "wordCount": null,
+          "title": "CC-4909 - Active Exploitation of Vulnerability in Microsoft Exchange Server (CVE-2026-145693)",
+          "imageUrl": null
+        },
+        {
           "id": "4e18c8e0-b308-4123-a26c-899c0a315b93",
           "author": "enquiries@nhsdigital.nhs.uk (NHS Digital)",
           "description": "Severity: Medium\n Mitel has provided configuration guidance and hardening scripts to reduce exposure while updates are prepared\n Mitel has provided configuration guidance and hardening scripts to reduce exposure while updates are prepared\n Updated: 03 Dec 2026",

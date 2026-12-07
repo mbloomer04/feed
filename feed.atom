@@ -2,10 +2,23 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://mbloomer04.github.io/feed/index.html</id>
     <title>Industry Feed</title>
-    <updated>2026-12-07T03:54:52.965Z</updated>
+    <updated>2026-12-07T14:30:04.440Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://mbloomer04.github.io/feed/index.html"/>
     <link rel="self" href="https://mbloomer04.github.io/feed/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[CC-4909 - Active Exploitation of Vulnerability in Microsoft Exchange Server (CVE-2026-145693)]]></title>
+        <id>2efa8685-67e9-46df-aed3-a796e8708b21</id>
+        <link href="https://digital.nhs.uk/cyber-alerts/2026/cc-4909"/>
+        <updated>2026-12-07T14:11:00.000Z</updated>
+        <summary type="html"><![CDATA[Severity: Medium
+ Successful exploitation of CVE-2026-145693 could allow an unauthenticated remote attacker to execute arbitrary JavaScript within an affected user's browser session
+ Successful exploitation of CVE-2026-145693 could allow an unauthenticated remote attacker to execute arbitrary JavaScript within an affected user's browser session
+ Updated: 07 Dec 2026]]></summary>
+        <author>
+            <name>enquiries@nhsdigital.nhs.uk (NHS Digital)</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Health Secretary sets plan for NHS to eradicate corridor care]]></title>
         <id>https://www.gov.uk/government/news/health-secretary-sets-plan-for-nhs-to-eradicate-corridor-care</id>
