@@ -6,6 +6,16 @@
       "siteUrl": "https://digital.nhs.uk/",
       "articles": [
         {
+          "id": "aff5355d-1d96-4bb1-8423-df1a132bc123",
+          "author": "enquiries@nhsdigital.nhs.uk (NHS Digital)",
+          "description": "Severity: Medium\n CVE-2026-125690 is a critical vulnerability chain that could allow an attacker to perform remote code execution\n CVE-2026-125690 is a critical vulnerability chain that could allow an attacker to perform remote code execution\n Updated: 08 Dec 2026",
+          "link": "https://digital.nhs.uk/cyber-alerts/2026/cc-4910",
+          "publishedOn": "2026-12-08T14:20:00.000Z",
+          "wordCount": null,
+          "title": "CC-4910 - TeamViewer Releases Updates Addressing Critical Vulnerability Chain",
+          "imageUrl": null
+        },
+        {
           "id": "2efa8685-67e9-46df-aed3-a796e8708b21",
           "author": "enquiries@nhsdigital.nhs.uk (NHS Digital)",
           "description": "Severity: Medium\n Successful exploitation of CVE-2026-145693 could allow an unauthenticated remote attacker to execute arbitrary JavaScript within an affected user's browser session\n Successful exploitation of CVE-2026-145693 could allow an unauthenticated remote attacker to execute arbitrary JavaScript within an affected user's browser session\n Updated: 07 Dec 2026",
@@ -1980,6 +1990,16 @@
       "siteUrl": "https://www.england.nhs.uk",
       "articles": [
         {
+          "id": "https://www.england.nhs.uk/?p=296614",
+          "author": "jboshell",
+          "description": "Dozens of patients with advanced bowel cancer are set to take part in a global clinical trial of a new treatment that has the potential to extend their lives, following the expansion of a world-leading NHS programme. The immunotherapy drug, which is given every two to three weeks via an intravenous drip, alongside chemotherapy – […]",
+          "link": "https://www.england.nhs.uk/2026/12/pioneering-nhs-scheme-to-help-develop-new-treatment-for-bowel-cancer-patients/",
+          "publishedOn": "2026-12-08T08:44:16.000Z",
+          "wordCount": null,
+          "title": "Pioneering NHS scheme to help develop new treatment for bowel cancer patients",
+          "imageUrl": null
+        },
+        {
           "id": "https://www.england.nhs.uk/?p=296451",
           "author": "jboshell",
           "description": "The NHS is managing a record-breaking flu wave, with England’s top doctor urging those eligible to get vaccinated as cases continue to rise. Figures published today show an average of 3,834 patients were in hospital beds with flu every day last week – the highest level ever recorded for this time of year and sixth […]",
@@ -2086,6 +2106,16 @@
       "feedUrl": "http://www.dh.gov.uk/en/Rss/Rss?Feed=DH_076655",
       "siteUrl": "https://www.gov.uk/government/organisations/department-of-health-and-social-care",
       "articles": [
+        {
+          "id": "https://www.gov.uk/government/publications/2026-resident-doctors-deal-implementation-update",
+          "author": null,
+          "description": "Progress update on the implementation of the 2026 resident doctors deal.",
+          "link": "https://www.gov.uk/government/publications/2026-resident-doctors-deal-implementation-update",
+          "publishedOn": "2026-12-08T08:51:33.000Z",
+          "wordCount": 870,
+          "title": "Guidance: 2026 resident doctors deal: implementation update",
+          "imageUrl": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png"
+        },
         {
           "id": "https://www.gov.uk/government/news/health-secretary-sets-plan-for-nhs-to-eradicate-corridor-care",
           "author": null,

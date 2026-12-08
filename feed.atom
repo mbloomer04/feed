@@ -2,10 +2,43 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://mbloomer04.github.io/feed/index.html</id>
     <title>Industry Feed</title>
-    <updated>2026-12-08T03:54:21.302Z</updated>
+    <updated>2026-12-08T15:02:44.930Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://mbloomer04.github.io/feed/index.html"/>
     <link rel="self" href="https://mbloomer04.github.io/feed/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[CC-4910 - TeamViewer Releases Updates Addressing Critical Vulnerability Chain]]></title>
+        <id>aff5355d-1d96-4bb1-8423-df1a132bc123</id>
+        <link href="https://digital.nhs.uk/cyber-alerts/2026/cc-4910"/>
+        <updated>2026-12-08T14:20:00.000Z</updated>
+        <summary type="html"><![CDATA[Severity: Medium
+ CVE-2026-125690 is a critical vulnerability chain that could allow an attacker to perform remote code execution
+ CVE-2026-125690 is a critical vulnerability chain that could allow an attacker to perform remote code execution
+ Updated: 08 Dec 2026]]></summary>
+        <author>
+            <name>enquiries@nhsdigital.nhs.uk (NHS Digital)</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Guidance: 2026 resident doctors deal: implementation update]]></title>
+        <id>https://www.gov.uk/government/publications/2026-resident-doctors-deal-implementation-update</id>
+        <link href="https://www.gov.uk/government/publications/2026-resident-doctors-deal-implementation-update"/>
+        <updated>2026-12-08T08:51:33.000Z</updated>
+        <summary type="html"><![CDATA[Progress update on the implementation of the 2026 resident doctors deal.]]></summary>
+        <author>
+            <name>Department of Health and Social Care - Activity on GOV.UK</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Pioneering NHS scheme to help develop new treatment for bowel cancer patients]]></title>
+        <id>https://www.england.nhs.uk/?p=296614</id>
+        <link href="https://www.england.nhs.uk/2026/12/pioneering-nhs-scheme-to-help-develop-new-treatment-for-bowel-cancer-patients/"/>
+        <updated>2026-12-08T08:44:16.000Z</updated>
+        <summary type="html"><![CDATA[Dozens of patients with advanced bowel cancer are set to take part in a global clinical trial of a new treatment that has the potential to extend their lives, following the expansion of a world-leading NHS programme. The immunotherapy drug, which is given every two to three weeks via an intravenous drip, alongside chemotherapy – […]]]></summary>
+        <author>
+            <name>jboshell</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[CC-4909 - Active Exploitation of Vulnerability in Microsoft Exchange Server (CVE-2026-145693)]]></title>
         <id>2efa8685-67e9-46df-aed3-a796e8708b21</id>
