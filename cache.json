@@ -6,6 +6,26 @@
       "siteUrl": "https://digital.nhs.uk/",
       "articles": [
         {
+          "id": "58669f2c-cf73-4f27-8b73-70731afdbec2",
+          "author": "enquiries@nhsdigital.nhs.uk (NHS Digital)",
+          "description": "Severity: Medium\n Scheduled security updates for Microsoft products address 1,329 vulnerabilities, including 2 zero-day vulnerabilities\n Scheduled security updates for Microsoft products address 1,329 vulnerabilities, including 2 zero-day vulnerabilities\n Updated: 09 Dec 2026",
+          "link": "https://digital.nhs.uk/cyber-alerts/2026/cc-4912",
+          "publishedOn": "2026-12-09T12:53:00.000Z",
+          "wordCount": null,
+          "title": "CC-4912 - Microsoft Releases December 2026 Security Updates",
+          "imageUrl": null
+        },
+        {
+          "id": "2ee68d30-7f47-4d51-bc82-5491741b6cc3",
+          "author": "enquiries@nhsdigital.nhs.uk (NHS Digital)",
+          "description": "Severity: High\n Successful exploitation of CVE-2026-142748 could allow an unauthenticated attacker to achieve remote code execution\n Successful exploitation of CVE-2026-142748 could allow an unauthenticated attacker to achieve remote code execution\n Updated: 09 Dec 2026",
+          "link": "https://digital.nhs.uk/cyber-alerts/2026/cc-4911",
+          "publishedOn": "2026-12-09T10:37:00.000Z",
+          "wordCount": null,
+          "title": "CC-4911 - Active Exploitation of Critical Microsoft .NET Framework Vulnerability (NemesIIS)",
+          "imageUrl": null
+        },
+        {
           "id": "aff5355d-1d96-4bb1-8423-df1a132bc123",
           "author": "enquiries@nhsdigital.nhs.uk (NHS Digital)",
           "description": "Severity: Medium\n CVE-2026-125690 is a critical vulnerability chain that could allow an attacker to perform remote code execution\n CVE-2026-125690 is a critical vulnerability chain that could allow an attacker to perform remote code execution\n Updated: 08 Dec 2026",
@@ -243,16 +263,6 @@
           "publishedOn": "2026-11-10T16:04:00.000Z",
           "wordCount": null,
           "title": "CC-4887 - Google Releases Security Update for Chrome",
-          "imageUrl": null
-        },
-        {
-          "id": "70fef89b-6512-4189-a538-f9bd1678cebb",
-          "author": "enquiries@nhsdigital.nhs.uk (NHS Digital)",
-          "description": "Severity: Medium\n Security updates to address seven vulnerabilities, including an actively exploited vulnerability (CVE-2026-19868)\n Security updates to address seven vulnerabilities, including an actively exploited vulnerability (CVE-2026-19868)\n Updated: 09 Nov 2026",
-          "link": "https://digital.nhs.uk/cyber-alerts/2026/cc-4886",
-          "publishedOn": "2026-11-09T15:11:00.000Z",
-          "wordCount": null,
-          "title": "CC-4486 - SonicWall Releases Security Advisory for SonicOS Platforms",
           "imageUrl": null
         }
       ]
@@ -2894,26 +2904,6 @@
           "publishedOn": "2026-11-10T08:24:22.000Z",
           "wordCount": 853,
           "title": "Official Statistics: Measures from the adult social care outcomes framework, England: 2025 to 2026",
-          "imageUrl": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png"
-        },
-        {
-          "id": "https://www.gov.uk/government/publications/primary-medical-services-directed-enhanced-services-directions",
-          "author": null,
-          "description": "Directions for the NHS from the Secretary of State for Health and Social Care governing the provision of Directed Enhanced Services (DESs) in general practice.",
-          "link": "https://www.gov.uk/government/publications/primary-medical-services-directed-enhanced-services-directions",
-          "publishedOn": "2026-11-09T16:42:42.000Z",
-          "wordCount": 1120,
-          "title": "Statutory guidance: Primary Medical Services (Directed Enhanced Services) Directions",
-          "imageUrl": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png"
-        },
-        {
-          "id": "https://www.gov.uk/government/publications/rough-sleeping-actions-for-the-health-and-care-sector",
-          "author": null,
-          "description": "What health and care organisations should do to support the Rough Sleeping Programme and help people move off the streets, including actions for winter 2026 to 2027.",
-          "link": "https://www.gov.uk/government/publications/rough-sleeping-actions-for-the-health-and-care-sector",
-          "publishedOn": "2026-11-09T16:37:53.000Z",
-          "wordCount": 945,
-          "title": "Guidance: Rough sleeping: actions for the health and care sector",
           "imageUrl": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png"
         }
       ]
