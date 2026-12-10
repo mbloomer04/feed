@@ -2,10 +2,135 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://mbloomer04.github.io/feed/index.html</id>
     <title>Industry Feed</title>
-    <updated>2026-12-10T04:55:33.696Z</updated>
+    <updated>2026-12-10T20:28:26.721Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://mbloomer04.github.io/feed/index.html"/>
     <link rel="self" href="https://mbloomer04.github.io/feed/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[Policy paper: Maternity and neonatal action plan: phase 1]]></title>
+        <id>https://www.gov.uk/government/publications/maternity-and-neonatal-action-plan-phase-1</id>
+        <link href="https://www.gov.uk/government/publications/maternity-and-neonatal-action-plan-phase-1"/>
+        <updated>2026-12-10T16:42:03.000Z</updated>
+        <summary type="html"><![CDATA[This plan sets out the first phase of action towards safer, fairer maternity and neonatal care in England.]]></summary>
+        <author>
+            <name>Department of Health and Social Care - Activity on GOV.UK</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[CC-4917 - Apache Releases Security Updates for Apache HTTP Server]]></title>
+        <id>84637700-4fce-4a4e-8a8b-7a4a3e3e2631</id>
+        <link href="https://digital.nhs.uk/cyber-alerts/2026/cc-4917"/>
+        <updated>2026-12-10T15:41:00.000Z</updated>
+        <summary type="html"><![CDATA[Severity: Medium
+ Successful exploitation of these vulnerabilities could allow an unauthenticated remote attacker to execute arbitrary code, bypass authentication controls or cause denial of service
+ Successful exploitation of these vulnerabilities could allow an unauthenticated remote attacker to execute arbitrary code, bypass authentication controls or cause denial of service
+ Updated: 10 Dec 2026]]></summary>
+        <author>
+            <name>enquiries@nhsdigital.nhs.uk (NHS Digital)</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[CC-4916 - Active Exploitation of Vulnerability CVE-2026-0342 in Palo Alto Network's PAN-OS]]></title>
+        <id>b3bc0493-2b0c-4784-b75b-ff26ef12a56b</id>
+        <link href="https://digital.nhs.uk/cyber-alerts/2026/cc-4916"/>
+        <updated>2026-12-10T14:54:00.000Z</updated>
+        <summary type="html"><![CDATA[Severity: Medium
+ Successful exploitation of CVE-2026-0342 could allow an unauthenticated remote attacker to cause denial-of-service (DoS) or make unauthorised requests to internal services.
+ Successful exploitation of CVE-2026-0342 could allow an unauthenticated remote attacker to cause denial-of-service (DoS) or make unauthorised requests to internal services.
+ Updated: 10 Dec 2026]]></summary>
+        <author>
+            <name>enquiries@nhsdigital.nhs.uk (NHS Digital)</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Correspondence: Letter to the chair of the Advisory Committee on Resource Allocation]]></title>
+        <id>https://www.gov.uk/government/publications/letter-to-the-chair-of-the-advisory-committee-on-resource-allocation</id>
+        <link href="https://www.gov.uk/government/publications/letter-to-the-chair-of-the-advisory-committee-on-resource-allocation"/>
+        <updated>2026-12-10T14:15:53.000Z</updated>
+        <summary type="html"><![CDATA[The Minister of State for Public Health and Patient Safety requests a review of the funding formula to support the allocation of local authority public health resources.]]></summary>
+        <author>
+            <name>Department of Health and Social Care - Activity on GOV.UK</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[CC-4915 - Critical Vulnerabilities in Citrix NetScaler Console]]></title>
+        <id>f9cb9f7b-46c2-4f52-9692-ad743b570ea6</id>
+        <link href="https://digital.nhs.uk/cyber-alerts/2026/cc-4915"/>
+        <updated>2026-12-10T13:30:00.000Z</updated>
+        <summary type="html"><![CDATA[Severity: Medium
+ Successful exploitation of vulnerabilities in Citrix NetScaler Console could allow an attacker to bypass authentication, execute arbitrary code or escalate privileges on affected appliances
+ Successful exploitation of vulnerabilities in Citrix NetScaler Console could allow an attacker to bypass authentication, execute arbitrary code or escalate privileges on affected appliances
+ Updated: 10 Dec 2026]]></summary>
+        <author>
+            <name>enquiries@nhsdigital.nhs.uk (NHS Digital)</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[CC-4914 - Active Exploitation of Vulnerability CVE-2026-145717 in F5 BIG-IP APM]]></title>
+        <id>98f3ce4b-b39f-46a9-8ff6-1cc4cd1593b2</id>
+        <link href="https://digital.nhs.uk/cyber-alerts/2026/cc-4914"/>
+        <updated>2026-12-10T12:42:00.000Z</updated>
+        <summary type="html"><![CDATA[Severity: Medium
+ Successful exploitation of CVE-2026-145717 could allow an unauthenticated remote attacker to execute arbitrary code on affected F5 BIG-IP APM devices
+ Successful exploitation of CVE-2026-145717 could allow an unauthenticated remote attacker to execute arbitrary code on affected F5 BIG-IP APM devices
+ Updated: 10 Dec 2026]]></summary>
+        <author>
+            <name>enquiries@nhsdigital.nhs.uk (NHS Digital)</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Independent report: Report of the Liverpool Community Health Independent Investigation]]></title>
+        <id>https://www.gov.uk/government/publications/report-of-the-liverpool-community-health-independent-investigation</id>
+        <link href="https://www.gov.uk/government/publications/report-of-the-liverpool-community-health-independent-investigation"/>
+        <updated>2026-12-10T12:07:20.000Z</updated>
+        <summary type="html"><![CDATA[Report and recommendations of the independent investigation into patient safety incidents at Liverpool Community Health NHS Trust.]]></summary>
+        <author>
+            <name>Department of Health and Social Care - Activity on GOV.UK</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[CC-4913 - Critical Zero-Day Vulnerability in FortiManager and FortiAnalyzer]]></title>
+        <id>28ddd359-b03a-4796-8454-eedd58186244</id>
+        <link href="https://digital.nhs.uk/cyber-alerts/2026/cc-4913"/>
+        <updated>2026-12-10T11:59:00.000Z</updated>
+        <summary type="html"><![CDATA[Severity: Medium
+ Successful exploitation of CVE-2026-147577 could allow an unauthenticated attacked to execute code or commands
+ Successful exploitation of CVE-2026-147577 could allow an unauthenticated attacked to execute code or commands
+ Updated: 10 Dec 2026]]></summary>
+        <author>
+            <name>enquiries@nhsdigital.nhs.uk (NHS Digital)</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Transparency data: Baseline data: cardiovascular disease modern service framework]]></title>
+        <id>https://www.gov.uk/government/publications/baseline-data-cardiovascular-disease-modern-service-framework</id>
+        <link href="https://www.gov.uk/government/publications/baseline-data-cardiovascular-disease-modern-service-framework"/>
+        <updated>2026-12-10T11:00:04.000Z</updated>
+        <summary type="html"><![CDATA[Baseline data for measuring progress against the 12 priority data standards.]]></summary>
+        <author>
+            <name>Department of Health and Social Care - Activity on GOV.UK</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Huge flu jump heaps pressure on NHS]]></title>
+        <id>https://www.england.nhs.uk/?p=296728</id>
+        <link href="https://www.england.nhs.uk/2026/12/huge-flu-jump-heaps-pressure-on-nhs/"/>
+        <updated>2026-12-10T10:08:26.000Z</updated>
+        <summary type="html"><![CDATA[NHS hospitals continue to deal with record levels of flu as the number of cases jumped by half in just a week. Figures published today show an average of 5,793 patients were in hospital beds with flu every day last week – up by 51% on the previous week’s total (3,834). This is the highest […]]]></summary>
+        <author>
+            <name>nowen</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[£70 million to boost safety and care for women and babies]]></title>
+        <id>https://www.gov.uk/government/news/70-million-to-boost-safety-and-care-for-women-and-babies</id>
+        <link href="https://www.gov.uk/government/news/70-million-to-boost-safety-and-care-for-women-and-babies"/>
+        <updated>2026-12-10T07:40:00.000Z</updated>
+        <summary type="html"><![CDATA[Government sets out first stage of maternity and neonatal care overhaul to improve safety and tackle inequalities.]]></summary>
+        <author>
+            <name>Department of Health and Social Care - Activity on GOV.UK</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Sussex review sets out terms of reference for investigation]]></title>
         <id>https://www.gov.uk/government/news/sussex-review-sets-out-terms-of-reference-for-investigation</id>
@@ -114,6 +239,16 @@
         <link href="https://www.gov.uk/government/news/health-secretary-sets-plan-for-nhs-to-eradicate-corridor-care"/>
         <updated>2026-12-06T23:01:45.000Z</updated>
         <summary type="html"><![CDATA[Government launches ambitious new plan to bring forward the existing aim to end  'unacceptable and degrading' corridor care]]></summary>
+        <author>
+            <name>Department of Health and Social Care - Activity on GOV.UK</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Official Statistics: Measures from the adult social care outcomes framework, England: 2025 to 2026]]></title>
+        <id>https://www.gov.uk/government/statistics/announcements/measures-from-the-adult-social-care-outcomes-framework-england-2025-to-2026</id>
+        <link href="https://www.gov.uk/government/statistics/announcements/measures-from-the-adult-social-care-outcomes-framework-england-2025-to-2026"/>
+        <updated>2026-12-04T16:52:24.000Z</updated>
+        <summary type="html"><![CDATA[Findings from ASCOF, which measures how well care services achieve outcomes including quality of life and whether long-term support needs are being met. Due to a processing error and client level data (CLD) needing further quality assurance, we will publish the 6 CLD-based metrics (ASCOF 2A, 2B, 2C, 2D, 2E and 3D) at a later date. If you have any questions, contact asc.statistics@dhsc.gov.uk.]]></summary>
         <author>
             <name>Department of Health and Social Care - Activity on GOV.UK</name>
         </author>

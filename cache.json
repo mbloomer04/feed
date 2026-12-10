@@ -6,6 +6,56 @@
       "siteUrl": "https://digital.nhs.uk/",
       "articles": [
         {
+          "id": "84637700-4fce-4a4e-8a8b-7a4a3e3e2631",
+          "author": "enquiries@nhsdigital.nhs.uk (NHS Digital)",
+          "description": "Severity: Medium\n Successful exploitation of these vulnerabilities could allow an unauthenticated remote attacker to execute arbitrary code, bypass authentication controls or cause denial of service\n Successful exploitation of these vulnerabilities could allow an unauthenticated remote attacker to execute arbitrary code, bypass authentication controls or cause denial of service\n Updated: 10 Dec 2026",
+          "link": "https://digital.nhs.uk/cyber-alerts/2026/cc-4917",
+          "publishedOn": "2026-12-10T15:41:00.000Z",
+          "wordCount": null,
+          "title": "CC-4917 - Apache Releases Security Updates for Apache HTTP Server",
+          "imageUrl": null
+        },
+        {
+          "id": "b3bc0493-2b0c-4784-b75b-ff26ef12a56b",
+          "author": "enquiries@nhsdigital.nhs.uk (NHS Digital)",
+          "description": "Severity: Medium\n Successful exploitation of CVE-2026-0342 could allow an unauthenticated remote attacker to cause denial-of-service (DoS) or make unauthorised requests to internal services.\n Successful exploitation of CVE-2026-0342 could allow an unauthenticated remote attacker to cause denial-of-service (DoS) or make unauthorised requests to internal services.\n Updated: 10 Dec 2026",
+          "link": "https://digital.nhs.uk/cyber-alerts/2026/cc-4916",
+          "publishedOn": "2026-12-10T14:54:00.000Z",
+          "wordCount": null,
+          "title": "CC-4916 - Active Exploitation of Vulnerability CVE-2026-0342 in Palo Alto Network's PAN-OS",
+          "imageUrl": null
+        },
+        {
+          "id": "f9cb9f7b-46c2-4f52-9692-ad743b570ea6",
+          "author": "enquiries@nhsdigital.nhs.uk (NHS Digital)",
+          "description": "Severity: Medium\n Successful exploitation of vulnerabilities in Citrix NetScaler Console could allow an attacker to bypass authentication, execute arbitrary code or escalate privileges on affected appliances\n Successful exploitation of vulnerabilities in Citrix NetScaler Console could allow an attacker to bypass authentication, execute arbitrary code or escalate privileges on affected appliances\n Updated: 10 Dec 2026",
+          "link": "https://digital.nhs.uk/cyber-alerts/2026/cc-4915",
+          "publishedOn": "2026-12-10T13:30:00.000Z",
+          "wordCount": null,
+          "title": "CC-4915 - Critical Vulnerabilities in Citrix NetScaler Console",
+          "imageUrl": null
+        },
+        {
+          "id": "98f3ce4b-b39f-46a9-8ff6-1cc4cd1593b2",
+          "author": "enquiries@nhsdigital.nhs.uk (NHS Digital)",
+          "description": "Severity: Medium\n Successful exploitation of CVE-2026-145717 could allow an unauthenticated remote attacker to execute arbitrary code on affected F5 BIG-IP APM devices\n Successful exploitation of CVE-2026-145717 could allow an unauthenticated remote attacker to execute arbitrary code on affected F5 BIG-IP APM devices\n Updated: 10 Dec 2026",
+          "link": "https://digital.nhs.uk/cyber-alerts/2026/cc-4914",
+          "publishedOn": "2026-12-10T12:42:00.000Z",
+          "wordCount": null,
+          "title": "CC-4914 - Active Exploitation of Vulnerability CVE-2026-145717 in F5 BIG-IP APM",
+          "imageUrl": null
+        },
+        {
+          "id": "28ddd359-b03a-4796-8454-eedd58186244",
+          "author": "enquiries@nhsdigital.nhs.uk (NHS Digital)",
+          "description": "Severity: Medium\n Successful exploitation of CVE-2026-147577 could allow an unauthenticated attacked to execute code or commands\n Successful exploitation of CVE-2026-147577 could allow an unauthenticated attacked to execute code or commands\n Updated: 10 Dec 2026",
+          "link": "https://digital.nhs.uk/cyber-alerts/2026/cc-4913",
+          "publishedOn": "2026-12-10T11:59:00.000Z",
+          "wordCount": null,
+          "title": "CC-4913 - Critical Zero-Day Vulnerability in FortiManager and FortiAnalyzer",
+          "imageUrl": null
+        },
+        {
           "id": "58669f2c-cf73-4f27-8b73-70731afdbec2",
           "author": "enquiries@nhsdigital.nhs.uk (NHS Digital)",
           "description": "Severity: Medium\n Scheduled security updates for Microsoft products address 1,329 vulnerabilities, including 2 zero-day vulnerabilities\n Scheduled security updates for Microsoft products address 1,329 vulnerabilities, including 2 zero-day vulnerabilities\n Updated: 09 Dec 2026",
@@ -1990,6 +2040,16 @@
       "siteUrl": "https://www.england.nhs.uk",
       "articles": [
         {
+          "id": "https://www.england.nhs.uk/?p=296728",
+          "author": "nowen",
+          "description": "NHS hospitals continue to deal with record levels of flu as the number of cases jumped by half in just a week. Figures published today show an average of 5,793 patients were in hospital beds with flu every day last week – up by 51% on the previous week’s total (3,834). This is the highest […]",
+          "link": "https://www.england.nhs.uk/2026/12/huge-flu-jump-heaps-pressure-on-nhs/",
+          "publishedOn": "2026-12-10T10:08:26.000Z",
+          "wordCount": null,
+          "title": "Huge flu jump heaps pressure on NHS",
+          "imageUrl": null
+        },
+        {
           "id": "https://www.england.nhs.uk/?p=296614",
           "author": "jboshell",
           "description": "Dozens of patients with advanced bowel cancer are set to take part in a global clinical trial of a new treatment that has the potential to extend their lives, following the expansion of a world-leading NHS programme. The immunotherapy drug, which is given every two to three weeks via an intravenous drip, alongside chemotherapy – […]",
@@ -2107,6 +2167,56 @@
       "siteUrl": "https://www.gov.uk/government/organisations/department-of-health-and-social-care",
       "articles": [
         {
+          "id": "https://www.gov.uk/government/publications/maternity-and-neonatal-action-plan-phase-1",
+          "author": null,
+          "description": "This plan sets out the first phase of action towards safer, fairer maternity and neonatal care in England.",
+          "link": "https://www.gov.uk/government/publications/maternity-and-neonatal-action-plan-phase-1",
+          "publishedOn": "2026-12-10T16:42:03.000Z",
+          "wordCount": 913,
+          "title": "Policy paper: Maternity and neonatal action plan: phase 1",
+          "imageUrl": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png"
+        },
+        {
+          "id": "https://www.gov.uk/government/publications/letter-to-the-chair-of-the-advisory-committee-on-resource-allocation",
+          "author": null,
+          "description": "The Minister of State for Public Health and Patient Safety requests a review of the funding formula to support the allocation of local authority public health resources.",
+          "link": "https://www.gov.uk/government/publications/letter-to-the-chair-of-the-advisory-committee-on-resource-allocation",
+          "publishedOn": "2026-12-10T14:15:53.000Z",
+          "wordCount": 997,
+          "title": "Correspondence: Letter to the chair of the Advisory Committee on Resource Allocation",
+          "imageUrl": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png"
+        },
+        {
+          "id": "https://www.gov.uk/government/publications/report-of-the-liverpool-community-health-independent-investigation",
+          "author": null,
+          "description": "Report and recommendations of the independent investigation into patient safety incidents at Liverpool Community Health NHS Trust.",
+          "link": "https://www.gov.uk/government/publications/report-of-the-liverpool-community-health-independent-investigation",
+          "publishedOn": "2026-12-10T12:07:20.000Z",
+          "wordCount": 1161,
+          "title": "Independent report: Report of the Liverpool Community Health Independent Investigation",
+          "imageUrl": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png"
+        },
+        {
+          "id": "https://www.gov.uk/government/publications/baseline-data-cardiovascular-disease-modern-service-framework",
+          "author": null,
+          "description": "Baseline data for measuring progress against the 12 priority data standards.",
+          "link": "https://www.gov.uk/government/publications/baseline-data-cardiovascular-disease-modern-service-framework",
+          "publishedOn": "2026-12-10T11:00:04.000Z",
+          "wordCount": 1039,
+          "title": "Transparency data: Baseline data: cardiovascular disease modern service framework",
+          "imageUrl": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png"
+        },
+        {
+          "id": "https://www.gov.uk/government/news/70-million-to-boost-safety-and-care-for-women-and-babies",
+          "author": null,
+          "description": "Government sets out first stage of maternity and neonatal care overhaul to improve safety and tackle inequalities.",
+          "link": "https://www.gov.uk/government/news/70-million-to-boost-safety-and-care-for-women-and-babies",
+          "publishedOn": "2026-12-10T07:40:00.000Z",
+          "wordCount": 4472,
+          "title": "£70 million to boost safety and care for women and babies",
+          "imageUrl": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png"
+        },
+        {
           "id": "https://www.gov.uk/government/news/sussex-review-sets-out-terms-of-reference-for-investigation",
           "author": null,
           "description": "Terms of reference published for Independent Review into University Hospitals Sussex NHS Foundation Trust Maternity and Neonatal Services",
@@ -2154,6 +2264,16 @@
           "publishedOn": "2026-12-06T23:01:45.000Z",
           "wordCount": 4323,
           "title": "Health Secretary sets plan for NHS to eradicate corridor care",
+          "imageUrl": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png"
+        },
+        {
+          "id": "https://www.gov.uk/government/statistics/announcements/measures-from-the-adult-social-care-outcomes-framework-england-2025-to-2026",
+          "author": null,
+          "description": "Findings from ASCOF, which measures how well care services achieve outcomes including quality of life and whether long-term support needs are being met. Due to a processing error and client level data (CLD) needing further quality assurance, we will publish the 6 CLD-based metrics (ASCOF 2A, 2B, 2C, 2D, 2E and 3D) at a later date. If you have any questions, contact asc.statistics@dhsc.gov.uk.",
+          "link": "https://www.gov.uk/government/statistics/announcements/measures-from-the-adult-social-care-outcomes-framework-england-2025-to-2026",
+          "publishedOn": "2026-12-04T16:52:24.000Z",
+          "wordCount": 853,
+          "title": "Official Statistics: Measures from the adult social care outcomes framework, England: 2025 to 2026",
           "imageUrl": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png"
         },
         {
