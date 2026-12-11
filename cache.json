@@ -6,6 +6,16 @@
       "siteUrl": "https://digital.nhs.uk/",
       "articles": [
         {
+          "id": "bf672bad-e625-4c78-b65d-b6c544fb4ecc",
+          "author": "enquiries@nhsdigital.nhs.uk (NHS Digital)",
+          "description": "Severity: High\n Successful exploitation of CVE-2026-105519 could allow an unauthenticated attacker to expose sensitive information, gain access to protected functionality, cause a denial-of-service, or execute code on an affected system\n Successful exploitation of CVE-2026-105519 could allow an unauthenticated attacker to expose sensitive information, gain access to protected functionality, cause a denial-of-service, or execute code on an affected system\n Updated: 11 Dec 2026",
+          "link": "https://digital.nhs.uk/cyber-alerts/2026/cc-4918",
+          "publishedOn": "2026-12-11T10:15:00.000Z",
+          "wordCount": null,
+          "title": "CC-4918 - Active Exploitation of IIS Vulnerability CVE-2026-105519",
+          "imageUrl": null
+        },
+        {
           "id": "84637700-4fce-4a4e-8a8b-7a4a3e3e2631",
           "author": "enquiries@nhsdigital.nhs.uk (NHS Digital)",
           "description": "Severity: Medium\n Successful exploitation of these vulnerabilities could allow an unauthenticated remote attacker to execute arbitrary code, bypass authentication controls or cause denial of service\n Successful exploitation of these vulnerabilities could allow an unauthenticated remote attacker to execute arbitrary code, bypass authentication controls or cause denial of service\n Updated: 10 Dec 2026",
@@ -263,46 +273,6 @@
           "publishedOn": "2026-11-12T12:46:00.000Z",
           "wordCount": null,
           "title": "CC-4892 - Critical Remote Code Execution Vulnerability in Apache HTTP Server",
-          "imageUrl": null
-        },
-        {
-          "id": "7a3a449d-b705-40ea-8078-77fee5591161",
-          "author": "enquiries@nhsdigital.nhs.uk (NHS Digital)",
-          "description": "Severity: Medium\n Security update for N-central addresses seven vulnerabilities, including two critical and five high severity vulnerabilities\n Security update for N-central addresses seven vulnerabilities, including two critical and five high severity vulnerabilities\n Updated: 11 Nov 2026",
-          "link": "https://digital.nhs.uk/cyber-alerts/2026/cc-4891",
-          "publishedOn": "2026-11-11T15:49:00.000Z",
-          "wordCount": null,
-          "title": "CC-4891 - N-able Releases Security Update for N-central",
-          "imageUrl": null
-        },
-        {
-          "id": "b95c49bb-d284-40ee-a311-75e1623ed3a6",
-          "author": "enquiries@nhsdigital.nhs.uk (NHS Digital)",
-          "description": "Severity: Medium\n Successful exploitation of CVE-2026-121653 could allow an unauthenticated attacker to achieve remote code execution\n Successful exploitation of CVE-2026-121653 could allow an unauthenticated attacker to achieve remote code execution\n Updated: 11 Nov 2026",
-          "link": "https://digital.nhs.uk/cyber-alerts/2026/cc-4890",
-          "publishedOn": "2026-11-11T15:47:00.000Z",
-          "wordCount": null,
-          "title": "CC-4890 - Ivanti Releases Critical Security Update for Endpoint Manager",
-          "imageUrl": null
-        },
-        {
-          "id": "924ae87c-4e30-448d-9461-29cf205859af",
-          "author": "enquiries@nhsdigital.nhs.uk (NHS Digital)",
-          "description": "Severity: Medium\n Scheduled security updates for Microsoft products address 1,235 vulnerabilities, including 1 zero-day vulnerability\n Scheduled security updates for Microsoft products address 1,235 vulnerabilities, including 1 zero-day vulnerability\n Updated: 11 Nov 2026",
-          "link": "https://digital.nhs.uk/cyber-alerts/2026/cc-4889",
-          "publishedOn": "2026-11-11T15:34:00.000Z",
-          "wordCount": null,
-          "title": "CC-4889 - Microsoft Releases November 2026 Security Updates",
-          "imageUrl": null
-        },
-        {
-          "id": "f67abc0b-d1d6-4803-a346-58e0aa9f506b",
-          "author": "enquiries@nhsdigital.nhs.uk (NHS Digital)",
-          "description": "Severity: Medium\n Security advisories address 98 vulnerabilities across multiple Fortinet products, including 19 critical vulnerabilities\n Security advisories address 98 vulnerabilities across multiple Fortinet products, including 19 critical vulnerabilities\n Updated: 11 Nov 2026",
-          "link": "https://digital.nhs.uk/cyber-alerts/2026/cc-4888",
-          "publishedOn": "2026-11-11T14:35:00.000Z",
-          "wordCount": null,
-          "title": "CC-4888 - Fortinet Releases Security Advisories Addressing Multiple Critical Vulnerabilities",
           "imageUrl": null
         }
       ]
@@ -2167,6 +2137,26 @@
       "siteUrl": "https://www.gov.uk/government/organisations/department-of-health-and-social-care",
       "articles": [
         {
+          "id": "https://www.gov.uk/government/news/more-clinical-trials-in-the-uk-to-help-tackle-conditions-like-obesity-and-diabetes",
+          "author": null,
+          "description": "•\tNew strategic partnership with Novo could see more Brits recruited to take part in global trials tackling conditions like obesity and diabetes.",
+          "link": "https://www.gov.uk/government/news/more-clinical-trials-in-the-uk-to-help-tackle-conditions-like-obesity-and-diabetes",
+          "publishedOn": "2026-12-11T10:10:01.000Z",
+          "wordCount": 3329,
+          "title": "More clinical trials in the UK to help tackle conditions like obesity and diabetes",
+          "imageUrl": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png"
+        },
+        {
+          "id": "https://www.gov.uk/government/statistics/announcements/uk-clinical-research-delivery-key-performance-indicators-data-to-november-2026",
+          "author": null,
+          "description": "Report bringing together data on the delivery of globally competitive clinical research through the UK Clinical Research Delivery programme.",
+          "link": "https://www.gov.uk/government/statistics/announcements/uk-clinical-research-delivery-key-performance-indicators-data-to-november-2026",
+          "publishedOn": "2026-12-11T09:58:28.000Z",
+          "wordCount": 747,
+          "title": "Official Statistics: UK Clinical Research Delivery key performance indicators: data to November 2026",
+          "imageUrl": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png"
+        },
+        {
           "id": "https://www.gov.uk/government/publications/maternity-and-neonatal-action-plan-phase-1",
           "author": null,
           "description": "This plan sets out the first phase of action towards safer, fairer maternity and neonatal care in England.",
@@ -2994,16 +2984,6 @@
           "publishedOn": "2026-11-12T00:01:02.000Z",
           "wordCount": 2926,
           "title": "More familiar carers and less travel under new social care plans",
-          "imageUrl": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png"
-        },
-        {
-          "id": "https://www.gov.uk/government/publications/recovery-support-services-and-lived-experience-initiatives",
-          "author": null,
-          "description": "Guidance on supporting lived experience initiatives and recovery support services to help people start and sustain recovery from problem alcohol and drug use.",
-          "link": "https://www.gov.uk/government/publications/recovery-support-services-and-lived-experience-initiatives",
-          "publishedOn": "2026-11-11T17:03:47.000Z",
-          "wordCount": 1297,
-          "title": "Guidance: Recovery support services and lived experience initiatives",
           "imageUrl": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png"
         }
       ]
