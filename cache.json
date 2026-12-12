@@ -6,6 +6,26 @@
       "siteUrl": "https://digital.nhs.uk/",
       "articles": [
         {
+          "id": "d6033cc9-776b-45e9-ab13-4af670a0f349",
+          "author": "enquiries@nhsdigital.nhs.uk (NHS Digital)",
+          "description": "Severity: Medium\n PaperCut has released security updates addressing three critical vulnerabilities in PaperCut NG/MF that could allow an unauthenticated threat actor to bypass authentication controls, access sensitive information or execute malicious code with elevated privileges under specific conditions\n PaperCut has released security updates addressing three critical vulnerabilities in PaperCut NG/MF that could allow an unauthenticated threat actor to bypass authentication controls, access sensitive information or execute malicious code with elevated privileges under specific conditions\n Updated: 11 Dec 2026",
+          "link": "https://digital.nhs.uk/cyber-alerts/2026/cc-4920",
+          "publishedOn": "2026-12-11T14:31:00.000Z",
+          "wordCount": null,
+          "title": "CC-4920 - PaperCut Releases Security Updates Addressing Three Critical Vulnerabilities in PaperCut NG/MF",
+          "imageUrl": null
+        },
+        {
+          "id": "569c61e1-9699-4da2-81a4-ddf5d372e94a",
+          "author": "enquiries@nhsdigital.nhs.uk (NHS Digital)",
+          "description": "Severity: Medium\n Successful exploitation of these vulnerabilities could allow attackers to bypass authentication, execute arbitrary code, escalate privileges, disclose sensitive information, or cause denial-of-service\n Successful exploitation of these vulnerabilities could allow attackers to bypass authentication, execute arbitrary code, escalate privileges, disclose sensitive information, or cause denial-of-service\n Updated: 11 Dec 2026",
+          "link": "https://digital.nhs.uk/cyber-alerts/2026/cc-4919",
+          "publishedOn": "2026-12-11T14:30:00.000Z",
+          "wordCount": null,
+          "title": "CC-4919 - Citrix Releases Critical Security Bulletin for NetScaler ADC, NetScaler Gateway, and NetScaler SVM",
+          "imageUrl": null
+        },
+        {
           "id": "bf672bad-e625-4c78-b65d-b6c544fb4ecc",
           "author": "enquiries@nhsdigital.nhs.uk (NHS Digital)",
           "description": "Severity: High\n Successful exploitation of CVE-2026-105519 could allow an unauthenticated attacker to expose sensitive information, gain access to protected functionality, cause a denial-of-service, or execute code on an affected system\n Successful exploitation of CVE-2026-105519 could allow an unauthenticated attacker to expose sensitive information, gain access to protected functionality, cause a denial-of-service, or execute code on an affected system\n Updated: 11 Dec 2026",
@@ -253,26 +273,6 @@
           "publishedOn": "2026-11-16T16:28:00.000Z",
           "wordCount": null,
           "title": "CC-4894 - Mitel Releases Security Update for MiCollab",
-          "imageUrl": null
-        },
-        {
-          "id": "31ca5c49-d53c-4d18-bbc7-e817f06e42b6",
-          "author": "enquiries@nhsdigital.nhs.uk (NHS Digital)",
-          "description": "Severity: Medium\n ConnectWise releases security advisory following abuse of third-party extensions to gain unauthorised access to ScreenConnect.\n ConnectWise releases security advisory following abuse of third-party extensions to gain unauthorised access to ScreenConnect.\n Updated: 12 Nov 2026",
-          "link": "https://digital.nhs.uk/cyber-alerts/2026/cc-4893",
-          "publishedOn": "2026-11-12T15:10:00.000Z",
-          "wordCount": null,
-          "title": "CC-4893 - ConnectWise Releases Security Advisory Following Unauthorised Access to ScreenConnect Environments",
-          "imageUrl": null
-        },
-        {
-          "id": "8fd3d2cb-13eb-4f84-952d-30b98abf84c5",
-          "author": "enquiries@nhsdigital.nhs.uk (NHS Digital)",
-          "description": "Severity: High\n Successful exploitation of CVE-2026-119618 could allow an unauthenticated attacker to achieve remote code execution\n Successful exploitation of CVE-2026-119618 could allow an unauthenticated attacker to achieve remote code execution\n Updated: 12 Nov 2026",
-          "link": "https://digital.nhs.uk/cyber-alerts/2026/cc-4892",
-          "publishedOn": "2026-11-12T12:46:00.000Z",
-          "wordCount": null,
-          "title": "CC-4892 - Critical Remote Code Execution Vulnerability in Apache HTTP Server",
           "imageUrl": null
         }
       ]
@@ -2010,6 +2010,16 @@
       "siteUrl": "https://www.england.nhs.uk",
       "articles": [
         {
+          "id": "https://www.england.nhs.uk/?p=296780",
+          "author": "Tom W",
+          "description": "The NHS is scrapping its blanket no water before surgery rule, as part of a major drive to help patients recover faster and leave hospital almost 2 days sooner. The new national toolkit, known as DrEaMing, encourages hospitals to help patients start drinking, eating and walking around within 24 hours of surgery, reducing the risk […]",
+          "link": "https://www.england.nhs.uk/2026/12/nhs-surgery-patients-home-2-days-earlier/",
+          "publishedOn": "2026-12-12T00:01:25.000Z",
+          "wordCount": null,
+          "title": "NHS drive to get surgery patients home up to 2 days earlier",
+          "imageUrl": null
+        },
+        {
           "id": "https://www.england.nhs.uk/?p=296728",
           "author": "nowen",
           "description": "NHS hospitals continue to deal with record levels of flu as the number of cases jumped by half in just a week. Figures published today show an average of 5,793 patients were in hospital beds with flu every day last week – up by 51% on the previous week’s total (3,834). This is the highest […]",
@@ -2107,26 +2117,6 @@
           "publishedOn": "2026-11-13T10:58:48.000Z",
           "wordCount": null,
           "title": "NHS statement on Microsoft outage",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.england.nhs.uk/?p=295392",
-          "author": "jboshell",
-          "description": "The NHS delivered its best 18-week elective performance for more than five years in September, as staff manage record demand on services. New NHS figures published today show almost 66% of patients on the waiting list have been waiting less than 18 weeks – the highest proportion since September 2021. The progress comes alongside a […]",
-          "link": "https://www.england.nhs.uk/2026/11/nhs-elective-performance-at-5-year-high-amid-record-demand/",
-          "publishedOn": "2026-11-12T09:51:06.000Z",
-          "wordCount": null,
-          "title": "NHS elective performance at 5-year high amid record demand",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.england.nhs.uk/?p=295382",
-          "author": "jboshell",
-          "description": "NHS patients living with advanced anal cancer can now benefit from a new life-extending treatment, hailed by the NHS’s top cancer doctor as “one of the most significant steps in decades” for people with the disease. The NHS rollout follows a major clinical trial which found that patients receiving the treatment lived on average 11 […]",
-          "link": "https://www.england.nhs.uk/2026/11/nhs-fast-tracks-rollout-of-first-ever-targeted-treatment-for-anal-cancer/",
-          "publishedOn": "2026-11-12T00:01:27.000Z",
-          "wordCount": null,
-          "title": "NHS fast tracks rollout of first ever targeted treatment for anal cancer",
           "imageUrl": null
         }
       ]
@@ -2964,26 +2954,6 @@
           "publishedOn": "2026-11-12T16:12:04.000Z",
           "wordCount": 5349,
           "title": "Minister McGovern's social care speech at the NCASC conference",
-          "imageUrl": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png"
-        },
-        {
-          "id": "https://www.gov.uk/government/publications/health-bill-patient-voice-fact-sheet",
-          "author": null,
-          "description": "Outlines the proposed legislative changes in the upcoming Health Bill to the way patient and public voice is listened to and acted upon within the health and care system.",
-          "link": "https://www.gov.uk/government/publications/health-bill-patient-voice-fact-sheet",
-          "publishedOn": "2026-11-12T12:06:53.000Z",
-          "wordCount": 1015,
-          "title": "Policy paper: Health Bill: patient voice - fact sheet",
-          "imageUrl": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png"
-        },
-        {
-          "id": "https://www.gov.uk/government/news/more-familiar-carers-and-less-travel-under-new-social-care-plans",
-          "author": null,
-          "description": "People receiving care at home are set to benefit from more personalised support from familiar carers under neighbourhood commissioning of social care",
-          "link": "https://www.gov.uk/government/news/more-familiar-carers-and-less-travel-under-new-social-care-plans",
-          "publishedOn": "2026-11-12T00:01:02.000Z",
-          "wordCount": 2926,
-          "title": "More familiar carers and less travel under new social care plans",
           "imageUrl": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png"
         }
       ]
