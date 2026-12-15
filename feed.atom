@@ -2,10 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://mbloomer04.github.io/feed/index.html</id>
     <title>Industry Feed</title>
-    <updated>2026-12-14T15:03:56.205Z</updated>
+    <updated>2026-12-15T12:20:37.311Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://mbloomer04.github.io/feed/index.html"/>
     <link rel="self" href="https://mbloomer04.github.io/feed/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[Guidance: Reporting of industry payments to the healthcare sector]]></title>
+        <id>https://www.gov.uk/government/publications/reporting-of-industry-payments-to-the-healthcare-sector</id>
+        <link href="https://www.gov.uk/government/publications/reporting-of-industry-payments-to-the-healthcare-sector"/>
+        <updated>2026-12-15T12:00:03.000Z</updated>
+        <summary type="html"><![CDATA[Information on the reporting the government expects industry to undertake on its payments to the healthcare sector in the UK.]]></summary>
+        <author>
+            <name>Department of Health and Social Care - Activity on GOV.UK</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[NHS drive to get surgery patients home up to 2 days earlier]]></title>
         <id>https://www.england.nhs.uk/?p=296780</id>
