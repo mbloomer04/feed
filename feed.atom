@@ -2,10 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://mbloomer04.github.io/feed/index.html</id>
     <title>Industry Feed</title>
-    <updated>2026-12-15T12:20:37.311Z</updated>
+    <updated>2026-12-16T06:14:00.121Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://mbloomer04.github.io/feed/index.html"/>
     <link rel="self" href="https://mbloomer04.github.io/feed/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[NHS calls ‘last orders’ for drug prescriptions ahead of Christmas]]></title>
+        <id>https://www.england.nhs.uk/?p=296937</id>
+        <link href="https://www.england.nhs.uk/2026/12/nhs-calls-last-orders-for-drug-prescriptions-ahead-of-christmas/"/>
+        <updated>2026-12-16T00:01:46.000Z</updated>
+        <summary type="html"><![CDATA[The NHS is reminding people to order their repeat prescriptions by Thursday 17 December to ensure they don’t run out of the medicines they need over Christmas. Last December saw a surge in urgent repeat prescription requests, with nearly 120,000 referrals (117,715) made by NHS 111 online to pharmacies in the final calendar month alone […]]]></summary>
+        <author>
+            <name>Tom W</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Guidance: Reporting of industry payments to the healthcare sector]]></title>
         <id>https://www.gov.uk/government/publications/reporting-of-industry-payments-to-the-healthcare-sector</id>
@@ -1232,19 +1242,6 @@
         <summary type="html"><![CDATA[Report bringing together data on the delivery of globally competitive clinical research through the UK Clinical Research Delivery programme.]]></summary>
         <author>
             <name>Department of Health and Social Care - Activity on GOV.UK</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[CC-4894 - Mitel Releases Security Update for MiCollab]]></title>
-        <id>208d0255-c3ac-4afc-8faf-075a44482e3e</id>
-        <link href="https://digital.nhs.uk/cyber-alerts/2026/cc-4894"/>
-        <updated>2026-11-16T16:28:00.000Z</updated>
-        <summary type="html"><![CDATA[Severity: Medium
- Successful exploitation could allow an unauthenticated remote attacker to execute commands, bypass authentication or upload arbitrary files. Vulnerabilities could be chained to increase their impact.
- Successful exploitation could allow an unauthenticated remote attacker to execute commands, bypass authentication or upload arbitrary files. Vulnerabilities could be chained to increase their impact.
- Updated: 16 Nov 2026]]></summary>
-        <author>
-            <name>enquiries@nhsdigital.nhs.uk (NHS Digital)</name>
         </author>
     </entry>
     <entry>
