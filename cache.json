@@ -6,6 +6,16 @@
       "siteUrl": "https://digital.nhs.uk/",
       "articles": [
         {
+          "id": "f5ba2108-d263-411a-a85f-fa79fb1ac42e",
+          "author": "enquiries@nhsdigital.nhs.uk (NHS Digital)",
+          "description": "Severity: Medium\n Successful exploitation of CVE-2026-142383 could allow an unauthenticated remote attacker to bypass authentication controls and execute requests with administrator privileges on affected FortiWeb appliances\n Successful exploitation of CVE-2026-142383 could allow an unauthenticated remote attacker to bypass authentication controls and execute requests with administrator privileges on affected FortiWeb appliances\n Updated: 17 Dec 2026",
+          "link": "https://digital.nhs.uk/cyber-alerts/2026/cc-4924",
+          "publishedOn": "2026-12-17T16:19:00.000Z",
+          "wordCount": null,
+          "title": "CC-4924 - Fortinet Releases Update for Critical Exploited Vulnerability in FortiWeb",
+          "imageUrl": null
+        },
+        {
           "id": "6bf32cf8-7579-4e08-8ebc-ea0328200261",
           "author": "enquiries@nhsdigital.nhs.uk (NHS Digital)",
           "description": "Severity: High\n Successful exploitation of CVE-2026-131524 could allow an unauthenticated remote attacker to execute arbitrary code as root on affected devices, leading to complete device compromise\n Successful exploitation of CVE-2026-131524 could allow an unauthenticated remote attacker to execute arbitrary code as root on affected devices, leading to complete device compromise\n Updated: 17 Dec 2026",
@@ -2030,6 +2040,16 @@
       "siteUrl": "https://www.england.nhs.uk",
       "articles": [
         {
+          "id": "https://www.england.nhs.uk/?p=297088",
+          "author": "Tom W",
+          "description": "The NHS’s top doctor has warned the public not to be complacent about flu, as winter viruses continue to pile pressure on the health service. The number of patients in hospital beds with flu last week was the second highest ever recorded by the NHS (5,699) – down marginally from the record from the week […]",
+          "link": "https://www.england.nhs.uk/2026/12/no-time-for-public-to-be-complacent-on-flu-warns-top-doctor/",
+          "publishedOn": "2026-12-17T10:30:31.000Z",
+          "wordCount": null,
+          "title": "‘No time for public to be complacent on flu’ warns top doctor",
+          "imageUrl": null
+        },
+        {
           "id": "https://www.england.nhs.uk/?p=297071",
           "author": "jboshell",
           "description": "Celebrities are backing a new NHS campaign after survey data revealed that 3 in 10 adults (30%) report they could have avoided a visit to A&E in the last year by using a different NHS service in hindsight. The campaign launches as the NHS prepares for increased seasonal demand this winter and follows research from […]",
@@ -2156,6 +2176,36 @@
       "feedUrl": "http://www.dh.gov.uk/en/Rss/Rss?Feed=DH_076655",
       "siteUrl": "https://www.gov.uk/government/organisations/department-of-health-and-social-care",
       "articles": [
+        {
+          "id": "https://www.gov.uk/government/publications/the-2024-voluntary-scheme-for-branded-medicines-pricing-access-and-growth-payment-percentage-for-2027",
+          "author": null,
+          "description": "Sets out the payment due from members of the voluntary scheme for branded medicines pricing, access and growth in 2027.",
+          "link": "https://www.gov.uk/government/publications/the-2024-voluntary-scheme-for-branded-medicines-pricing-access-and-growth-payment-percentage-for-2027",
+          "publishedOn": "2026-12-17T14:00:02.000Z",
+          "wordCount": 949,
+          "title": "Guidance: The 2024 voluntary scheme for branded medicines pricing, access and growth: payment percentage for 2027",
+          "imageUrl": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png"
+        },
+        {
+          "id": "https://www.gov.uk/government/publications/voluntary-scheme-aggregate-net-sales-and-payment-information-november-2026",
+          "author": null,
+          "description": "Information on how the 2024 voluntary scheme for branded medicines pricing, access and growth (VPAG) is controlling spend on branded medicines in the NHS.",
+          "link": "https://www.gov.uk/government/publications/voluntary-scheme-aggregate-net-sales-and-payment-information-november-2026",
+          "publishedOn": "2026-12-17T14:00:02.000Z",
+          "wordCount": 933,
+          "title": "Transparency data: Voluntary scheme aggregate net sales and payment information: November 2026",
+          "imageUrl": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png"
+        },
+        {
+          "id": "https://www.gov.uk/government/news/young-people-urged-to-get-free-menb-jab-as-deadline-extended",
+          "author": null,
+          "description": "Ministers have agreed the extension in England to give eligible young people more time to get vaccinated over the holidays and when they return to university",
+          "link": "https://www.gov.uk/government/news/young-people-urged-to-get-free-menb-jab-as-deadline-extended",
+          "publishedOn": "2026-12-17T13:06:30.000Z",
+          "wordCount": 3045,
+          "title": "Young people urged to get free MenB jab as deadline extended",
+          "imageUrl": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png"
+        },
         {
           "id": "https://www.gov.uk/government/publications/ban-on-the-sale-of-high-caffeine-energy-drinks-to-children-under-16-draft-implementation-guidance",
           "author": null,
