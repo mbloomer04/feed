@@ -2,10 +2,73 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://mbloomer04.github.io/feed/index.html</id>
     <title>Industry Feed</title>
-    <updated>2026-12-17T04:02:19.091Z</updated>
+    <updated>2026-12-17T11:21:53.727Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://mbloomer04.github.io/feed/index.html"/>
     <link rel="self" href="https://mbloomer04.github.io/feed/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[CC-4923 - Critical Zero-Day Vulnerability CVE-2026-131524 in Cisco ASA and FTD]]></title>
+        <id>6bf32cf8-7579-4e08-8ebc-ea0328200261</id>
+        <link href="https://digital.nhs.uk/cyber-alerts/2026/cc-4923"/>
+        <updated>2026-12-17T10:30:00.000Z</updated>
+        <summary type="html"><![CDATA[Severity: High
+ Successful exploitation of CVE-2026-131524 could allow an unauthenticated remote attacker to execute arbitrary code as root on affected devices, leading to complete device compromise
+ Successful exploitation of CVE-2026-131524 could allow an unauthenticated remote attacker to execute arbitrary code as root on affected devices, leading to complete device compromise
+ Updated: 17 Dec 2026]]></summary>
+        <author>
+            <name>enquiries@nhsdigital.nhs.uk (NHS Digital)</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Guidance: Ban on the sale of high-caffeine energy drinks to children under 16: draft implementation guidance]]></title>
+        <id>https://www.gov.uk/government/publications/ban-on-the-sale-of-high-caffeine-energy-drinks-to-children-under-16-draft-implementation-guidance</id>
+        <link href="https://www.gov.uk/government/publications/ban-on-the-sale-of-high-caffeine-energy-drinks-to-children-under-16-draft-implementation-guidance"/>
+        <updated>2026-12-17T10:21:29.000Z</updated>
+        <summary type="html"><![CDATA[Information for businesses and food authorities about the restrictions on sales of high-caffeine energy drinks to children under 16 in England.]]></summary>
+        <author>
+            <name>Department of Health and Social Care - Activity on GOV.UK</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Healthcare for UK nationals living in Portugal]]></title>
+        <id>https://www.gov.uk/guidance/healthcare-in-portugal-including-madeira</id>
+        <link href="https://www.gov.uk/guidance/healthcare-in-portugal-including-madeira"/>
+        <updated>2026-12-17T10:02:08.000Z</updated>
+        <summary type="html"><![CDATA[How to get state healthcare if you live, work or study in Portugal.]]></summary>
+        <author>
+            <name>Department of Health and Social Care - Activity on GOV.UK</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Guidance: Adult social care outcomes framework: handbook of definitions]]></title>
+        <id>https://www.gov.uk/government/publications/adult-social-care-outcomes-framework-handbook-of-definitions</id>
+        <link href="https://www.gov.uk/government/publications/adult-social-care-outcomes-framework-handbook-of-definitions"/>
+        <updated>2026-12-17T09:30:05.000Z</updated>
+        <summary type="html"><![CDATA[Sets out the technical detail of each adult social care outcomes framework (ASCOF) measure.]]></summary>
+        <author>
+            <name>Department of Health and Social Care - Activity on GOV.UK</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Official Statistics: Measures from the adult social care outcomes framework, England: 2025 to 2026]]></title>
+        <id>https://www.gov.uk/government/statistics/measures-from-the-adult-social-care-outcomes-framework-england-2025-to-2026</id>
+        <link href="https://www.gov.uk/government/statistics/measures-from-the-adult-social-care-outcomes-framework-england-2025-to-2026"/>
+        <updated>2026-12-17T09:30:04.000Z</updated>
+        <summary type="html"><![CDATA[Findings from ASCOF, which measures how well care services achieve outcomes including quality of life and whether long-term support needs are being met.]]></summary>
+        <author>
+            <name>Department of Health and Social Care - Activity on GOV.UK</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Celebrities back NHS campaign as 1 in 3 admit to avoidable A&E visit]]></title>
+        <id>https://www.england.nhs.uk/?p=297071</id>
+        <link href="https://www.england.nhs.uk/2026/12/celebrities-back-nhs-campaign-as-1-in-3-admit-avoidable-ae-visit/"/>
+        <updated>2026-12-17T08:29:26.000Z</updated>
+        <summary type="html"><![CDATA[Celebrities are backing a new NHS campaign after survey data revealed that 3 in 10 adults (30%) report they could have avoided a visit to A&E in the last year by using a different NHS service in hindsight. The campaign launches as the NHS prepares for increased seasonal demand this winter and follows research from […]]]></summary>
+        <author>
+            <name>jboshell</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Banning the sale of high-caffeine energy drinks to children]]></title>
         <id>https://www.gov.uk/government/consultations/banning-the-sale-of-high-caffeine-energy-drinks-to-children</id>

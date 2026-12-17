@@ -6,6 +6,16 @@
       "siteUrl": "https://digital.nhs.uk/",
       "articles": [
         {
+          "id": "6bf32cf8-7579-4e08-8ebc-ea0328200261",
+          "author": "enquiries@nhsdigital.nhs.uk (NHS Digital)",
+          "description": "Severity: High\n Successful exploitation of CVE-2026-131524 could allow an unauthenticated remote attacker to execute arbitrary code as root on affected devices, leading to complete device compromise\n Successful exploitation of CVE-2026-131524 could allow an unauthenticated remote attacker to execute arbitrary code as root on affected devices, leading to complete device compromise\n Updated: 17 Dec 2026",
+          "link": "https://digital.nhs.uk/cyber-alerts/2026/cc-4923",
+          "publishedOn": "2026-12-17T10:30:00.000Z",
+          "wordCount": null,
+          "title": "CC-4923 - Critical Zero-Day Vulnerability CVE-2026-131524 in Cisco ASA and FTD",
+          "imageUrl": null
+        },
+        {
           "id": "5d3994d4-caf3-4b56-96cd-472459f7adc1",
           "author": "enquiries@nhsdigital.nhs.uk (NHS Digital)",
           "description": "Severity: High\n Successful exploitation of CVE-2026-127507 could allow an unauthenticated remote attacker to execute arbitrary code and compromise the affected Oracle XML Database component\n Successful exploitation of CVE-2026-127507 could allow an unauthenticated remote attacker to execute arbitrary code and compromise the affected Oracle XML Database component\n Updated: 16 Dec 2026",
@@ -2020,6 +2030,16 @@
       "siteUrl": "https://www.england.nhs.uk",
       "articles": [
         {
+          "id": "https://www.england.nhs.uk/?p=297071",
+          "author": "jboshell",
+          "description": "Celebrities are backing a new NHS campaign after survey data revealed that 3 in 10 adults (30%) report they could have avoided a visit to A&E in the last year by using a different NHS service in hindsight. The campaign launches as the NHS prepares for increased seasonal demand this winter and follows research from […]",
+          "link": "https://www.england.nhs.uk/2026/12/celebrities-back-nhs-campaign-as-1-in-3-admit-avoidable-ae-visit/",
+          "publishedOn": "2026-12-17T08:29:26.000Z",
+          "wordCount": null,
+          "title": "Celebrities back NHS campaign as 1 in 3 admit to avoidable A&E visit",
+          "imageUrl": null
+        },
+        {
           "id": "https://www.england.nhs.uk/?p=296937",
           "author": "Tom W",
           "description": "The NHS is reminding people to order their repeat prescriptions by Thursday 17 December to ensure they don’t run out of the medicines they need over Christmas. Last December saw a surge in urgent repeat prescription requests, with nearly 120,000 referrals (117,715) made by NHS 111 online to pharmacies in the final calendar month alone […]",
@@ -2136,6 +2156,46 @@
       "feedUrl": "http://www.dh.gov.uk/en/Rss/Rss?Feed=DH_076655",
       "siteUrl": "https://www.gov.uk/government/organisations/department-of-health-and-social-care",
       "articles": [
+        {
+          "id": "https://www.gov.uk/government/publications/ban-on-the-sale-of-high-caffeine-energy-drinks-to-children-under-16-draft-implementation-guidance",
+          "author": null,
+          "description": "Information for businesses and food authorities about the restrictions on sales of high-caffeine energy drinks to children under 16 in England.",
+          "link": "https://www.gov.uk/government/publications/ban-on-the-sale-of-high-caffeine-energy-drinks-to-children-under-16-draft-implementation-guidance",
+          "publishedOn": "2026-12-17T10:21:29.000Z",
+          "wordCount": 1046,
+          "title": "Guidance: Ban on the sale of high-caffeine energy drinks to children under 16: draft implementation guidance",
+          "imageUrl": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png"
+        },
+        {
+          "id": "https://www.gov.uk/guidance/healthcare-in-portugal-including-madeira",
+          "author": null,
+          "description": "How to get state healthcare if you live, work or study in Portugal.",
+          "link": "https://www.gov.uk/guidance/healthcare-in-portugal-including-madeira",
+          "publishedOn": "2026-12-17T10:02:08.000Z",
+          "wordCount": 4384,
+          "title": "Healthcare for UK nationals living in Portugal",
+          "imageUrl": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png"
+        },
+        {
+          "id": "https://www.gov.uk/government/publications/adult-social-care-outcomes-framework-handbook-of-definitions",
+          "author": null,
+          "description": "Sets out the technical detail of each adult social care outcomes framework (ASCOF) measure.",
+          "link": "https://www.gov.uk/government/publications/adult-social-care-outcomes-framework-handbook-of-definitions",
+          "publishedOn": "2026-12-17T09:30:05.000Z",
+          "wordCount": 1059,
+          "title": "Guidance: Adult social care outcomes framework: handbook of definitions",
+          "imageUrl": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png"
+        },
+        {
+          "id": "https://www.gov.uk/government/statistics/measures-from-the-adult-social-care-outcomes-framework-england-2025-to-2026",
+          "author": null,
+          "description": "Findings from ASCOF, which measures how well care services achieve outcomes including quality of life and whether long-term support needs are being met.",
+          "link": "https://www.gov.uk/government/statistics/measures-from-the-adult-social-care-outcomes-framework-england-2025-to-2026",
+          "publishedOn": "2026-12-17T09:30:04.000Z",
+          "wordCount": 1340,
+          "title": "Official Statistics: Measures from the adult social care outcomes framework, England: 2025 to 2026",
+          "imageUrl": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png"
+        },
         {
           "id": "https://www.gov.uk/government/consultations/banning-the-sale-of-high-caffeine-energy-drinks-to-children",
           "author": null,
