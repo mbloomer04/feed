@@ -2,10 +2,30 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://mbloomer04.github.io/feed/index.html</id>
     <title>Industry Feed</title>
-    <updated>2026-12-18T14:32:41.610Z</updated>
+    <updated>2026-12-18T19:23:53.265Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://mbloomer04.github.io/feed/index.html"/>
     <link rel="self" href="https://mbloomer04.github.io/feed/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[Transparency data: MenB vaccination programme: eligible residential further education settings]]></title>
+        <id>https://www.gov.uk/government/publications/menb-vaccination-eligible-residential-further-education-settings</id>
+        <link href="https://www.gov.uk/government/publications/menb-vaccination-eligible-residential-further-education-settings"/>
+        <updated>2026-12-18T16:33:20.000Z</updated>
+        <summary type="html"><![CDATA[List of residential further education settings whose students may be eligible for the one-off MenB vaccination programme.]]></summary>
+        <author>
+            <name>Department of Health and Social Care - Activity on GOV.UK</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Independent report: Independent review into mental health conditions, ADHD and autism: final report]]></title>
+        <id>https://www.gov.uk/government/publications/independent-review-into-mental-health-conditions-adhd-and-autism-final-report</id>
+        <link href="https://www.gov.uk/government/publications/independent-review-into-mental-health-conditions-adhd-and-autism-final-report"/>
+        <updated>2026-12-18T14:34:53.000Z</updated>
+        <summary type="html"><![CDATA[Final report detailing the findings of the independent review into the prevalence and support for mental health conditions, ADHD and autism.]]></summary>
+        <author>
+            <name>Department of Health and Social Care - Activity on GOV.UK</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[CC-4927 - SonicWall Releases Critical Security Advisory for SMA1000 Series Appliances]]></title>
         <id>7af45b99-9706-4bb2-9c27-172e5053e2ec</id>
