@@ -274,36 +274,6 @@
           "wordCount": null,
           "title": "CC-4901 - Ruby Releases Security Advisories Addressing Critical Vulnerabilities",
           "imageUrl": null
-        },
-        {
-          "id": "324b2b56-9e48-4c53-8641-99e35eb33e24",
-          "author": "enquiries@nhsdigital.nhs.uk (NHS Digital)",
-          "description": "Severity: Medium\n Updates address 7 critical vulnerabilities. Successful exploitation could allow for the creation of denial-of-service conditions, and in some cases remote code execution.\n Updates address 7 critical vulnerabilities. Successful exploitation could allow for the creation of denial-of-service conditions, and in some cases remote code execution.\n Updated: 19 Nov 2026",
-          "link": "https://digital.nhs.uk/cyber-alerts/2026/cc-4900",
-          "publishedOn": "2026-11-19T16:30:00.000Z",
-          "wordCount": null,
-          "title": "CC-4900 - PHP Releases Updates for Multiple Vulnerabilities",
-          "imageUrl": null
-        },
-        {
-          "id": "0e069b30-eff9-4de2-b316-847cf1b3eaaf",
-          "author": "enquiries@nhsdigital.nhs.uk (NHS Digital)",
-          "description": "Severity: High\n Successful exploitation of CVE-2026-123890 could allow a remote attacker to bypass authentication\n Successful exploitation of CVE-2026-123890 could allow a remote attacker to bypass authentication\n Updated: 19 Nov 2026",
-          "link": "https://digital.nhs.uk/cyber-alerts/2026/cc-4899",
-          "publishedOn": "2026-11-19T16:29:00.000Z",
-          "wordCount": null,
-          "title": "CC-4899 - Critical Zero-Day Vulnerability in VMware vCenter",
-          "imageUrl": null
-        },
-        {
-          "id": "8d3515da-6817-4b5e-8dac-769ed6db12ee",
-          "author": "enquiries@nhsdigital.nhs.uk (NHS Digital)",
-          "description": "Severity: Medium\n The security notification addresses six critical vulnerabilities that could allow an attacker to cause a denial-of-service (DoS) condition or achieve remote code execution (RCE) on the BIG-IP system\n The security notification addresses six critical vulnerabilities that could allow an attacker to cause a denial-of-service (DoS) condition or achieve remote code execution (RCE) on the BIG-IP system\n Updated: 19 Nov 2026",
-          "link": "https://digital.nhs.uk/cyber-alerts/2026/cc-4898",
-          "publishedOn": "2026-11-19T15:38:00.000Z",
-          "wordCount": null,
-          "title": "CC-4898 - F5 Releases Out-of-band Security Notification for Critical Vulnerabilities in BIG-IP",
-          "imageUrl": null
         }
       ]
     },
@@ -3054,16 +3024,6 @@
           "publishedOn": "2026-11-20T09:57:29.000Z",
           "wordCount": 2246,
           "title": "New AI guidance to cut paperwork and free more time for care",
-          "imageUrl": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png"
-        },
-        {
-          "id": "https://www.gov.uk/government/statistics/announcements/adult-social-care-provider-statistics-england-quarterly-update-to-february-2027",
-          "author": null,
-          "description": "Official statistics on the number of people receiving adult social care services, and information on adult social care settings.",
-          "link": "https://www.gov.uk/government/statistics/announcements/adult-social-care-provider-statistics-england-quarterly-update-to-february-2027",
-          "publishedOn": "2026-11-19T15:28:17.000Z",
-          "wordCount": 763,
-          "title": "Official Statistics: Adult social care provider statistics, England: quarterly update to February 2027",
           "imageUrl": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png"
         }
       ]
