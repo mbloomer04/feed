@@ -264,16 +264,6 @@
           "wordCount": null,
           "title": "CC-4902 - Active Exploitation of Vulnerability in Cisco Expressway Series",
           "imageUrl": null
-        },
-        {
-          "id": "50c204f1-7bab-4a87-bed9-4e11dd3cf4c1",
-          "author": "enquiries@nhsdigital.nhs.uk (NHS Digital)",
-          "description": "Severity: Medium\n Security advisories address seven vulnerabilities including three of critical severity that could allow an unauthenticated attacker to achieve remote code execution\n Security advisories address seven vulnerabilities including three of critical severity that could allow an unauthenticated attacker to achieve remote code execution\n Updated: 20 Nov 2026",
-          "link": "https://digital.nhs.uk/cyber-alerts/2026/cc-4901",
-          "publishedOn": "2026-11-20T12:40:00.000Z",
-          "wordCount": null,
-          "title": "CC-4901 - Ruby Releases Security Advisories Addressing Critical Vulnerabilities",
-          "imageUrl": null
         }
       ]
     },
