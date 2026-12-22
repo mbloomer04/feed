@@ -6,6 +6,16 @@
       "siteUrl": "https://digital.nhs.uk/",
       "articles": [
         {
+          "id": "2fcf59c5-47fa-4ee9-9da1-7142551a49a0",
+          "author": "enquiries@nhsdigital.nhs.uk (NHS Digital)",
+          "description": "Severity: High\n Customer systems have been accessed using credentials stolen from an Ivanti ITSM Cloud Breach\n Customer systems have been accessed using credentials stolen from an Ivanti ITSM Cloud Breach\n Updated: 22 Dec 2026",
+          "link": "https://digital.nhs.uk/cyber-alerts/2026/cc-4928",
+          "publishedOn": "2026-12-22T14:03:00.000Z",
+          "wordCount": null,
+          "title": "CC-4928 - Customers Breached Following Ivanti IT Service Management (ITSM) Cloud Breach",
+          "imageUrl": null
+        },
+        {
           "id": "7af45b99-9706-4bb2-9c27-172e5053e2ec",
           "author": "enquiries@nhsdigital.nhs.uk (NHS Digital)",
           "description": "Severity: Medium\n Security advisory addresses a critical vulnerability that could lead to remote code execution\n Security advisory addresses a critical vulnerability that could lead to remote code execution\n Updated: 18 Dec 2026",
@@ -2118,16 +2128,6 @@
           "wordCount": null,
           "title": "NHS rolls out new staff training to crack down on snooping",
           "imageUrl": null
-        },
-        {
-          "id": "https://www.england.nhs.uk/?p=295953",
-          "author": "rwootton",
-          "description": "The NHS has started inviting hundreds of women to the world’s largest artificial intelligence (AI) assisted breast screening trial, using technology that has the potential to transform breast cancer diagnosis. Nearly 700,000 women attending routine NHS breast screening over the next 3 years are set to take part in the trial to see if AI-assisted […]",
-          "link": "https://www.england.nhs.uk/2026/11/first-women-join-world-leading-ai-assisted-nhs-breast-screening-trial/",
-          "publishedOn": "2026-11-23T00:01:39.000Z",
-          "wordCount": null,
-          "title": "First women join world-leading AI-assisted NHS breast screening trial",
-          "imageUrl": null
         }
       ]
     },
@@ -2136,6 +2136,136 @@
       "feedUrl": "http://www.dh.gov.uk/en/Rss/Rss?Feed=DH_076655",
       "siteUrl": "https://www.gov.uk/government/organisations/department-of-health-and-social-care",
       "articles": [
+        {
+          "id": "https://www.gov.uk/guidance/tobacco-and-vaping-product-vending-machine-ban",
+          "author": null,
+          "description": "Restrictions on vending machines selling tobacco, herbal smoking products and cigarette papers, and vaping and nicotine products.",
+          "link": "https://www.gov.uk/guidance/tobacco-and-vaping-product-vending-machine-ban",
+          "publishedOn": "2026-12-22T16:34:05.000Z",
+          "wordCount": 3245,
+          "title": "Tobacco and vaping product vending machine ban",
+          "imageUrl": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png"
+        },
+        {
+          "id": "https://www.gov.uk/guidance/selling-vaping-and-nicotine-products",
+          "author": null,
+          "description": "Age of sale rules and related regulations for vaping and nicotine products.",
+          "link": "https://www.gov.uk/guidance/selling-vaping-and-nicotine-products",
+          "publishedOn": "2026-12-22T16:33:43.000Z",
+          "wordCount": 8693,
+          "title": "Selling vaping and nicotine products",
+          "imageUrl": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png"
+        },
+        {
+          "id": "https://www.gov.uk/guidance/tobacco-vaping-and-nicotine-products-fixed-penalty-notices",
+          "author": null,
+          "description": "Information about changes to fixed penalty notices for offences related to tobacco, vaping and nicotine products from 29 October 2026 and 1 January 2027.",
+          "link": "https://www.gov.uk/guidance/tobacco-vaping-and-nicotine-products-fixed-penalty-notices",
+          "publishedOn": "2026-12-22T16:33:30.000Z",
+          "wordCount": 8482,
+          "title": "Tobacco, vaping and nicotine products: fixed penalty notices",
+          "imageUrl": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png"
+        },
+        {
+          "id": "https://www.gov.uk/guidance/selling-tobacco-herbal-smoking-products-and-cigarette-papers",
+          "author": null,
+          "description": "Changes to age of sale rules and related regulations for tobacco and herbal smoking products and cigarette papers from 29 October 2026 and 1 January 2027.",
+          "link": "https://www.gov.uk/guidance/selling-tobacco-herbal-smoking-products-and-cigarette-papers",
+          "publishedOn": "2026-12-22T16:33:23.000Z",
+          "wordCount": 10061,
+          "title": "Selling tobacco, herbal smoking products and cigarette papers",
+          "imageUrl": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png"
+        },
+        {
+          "id": "https://www.gov.uk/government/statistics/adult-social-care-activity-report-england-2024-to-2025",
+          "author": null,
+          "description": "Official statistics in development on adult social care activity including data on requests for support, provision of care services, and reviews of care and support plans.",
+          "link": "https://www.gov.uk/government/statistics/adult-social-care-activity-report-england-2024-to-2025",
+          "publishedOn": "2026-12-22T16:13:46.000Z",
+          "wordCount": 1971,
+          "title": "Official Statistics: Adult social care activity report, England: 2024 to 2025",
+          "imageUrl": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png"
+        },
+        {
+          "id": "https://www.gov.uk/government/statistics/measures-from-the-adult-social-care-outcomes-framework-england-2024-to-2025",
+          "author": null,
+          "description": "Findings from ASCOF, which measures how well care services achieve outcomes including quality of life and whether long-term support needs are being met.",
+          "link": "https://www.gov.uk/government/statistics/measures-from-the-adult-social-care-outcomes-framework-england-2024-to-2025",
+          "publishedOn": "2026-12-22T16:13:35.000Z",
+          "wordCount": 1680,
+          "title": "Official Statistics: Measures from the adult social care outcomes framework, England: 2024 to 2025",
+          "imageUrl": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png"
+        },
+        {
+          "id": "https://www.gov.uk/government/statistics/announcements/measures-from-the-adult-social-care-outcomes-framework-england-2024-to-2025--2",
+          "author": null,
+          "description": "Publication of official statistics derived from adult social care client level data, covering reablement outcomes, admissions to care homes and independence.",
+          "link": "https://www.gov.uk/government/statistics/announcements/measures-from-the-adult-social-care-outcomes-framework-england-2024-to-2025--2",
+          "publishedOn": "2026-12-22T16:10:21.000Z",
+          "wordCount": 675,
+          "title": "Official Statistics: Measures from the adult social care outcomes framework, England: 2024 to 2025",
+          "imageUrl": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png"
+        },
+        {
+          "id": "https://www.gov.uk/government/statistics/announcements/measures-from-the-adult-social-care-outcomes-framework-england-2025-to-2026--2",
+          "author": null,
+          "description": "Publication of official statistics derived from adult social care client level data, covering reablement outcomes, admissions to care homes and independence.",
+          "link": "https://www.gov.uk/government/statistics/announcements/measures-from-the-adult-social-care-outcomes-framework-england-2025-to-2026--2",
+          "publishedOn": "2026-12-22T16:08:23.000Z",
+          "wordCount": 675,
+          "title": "Official Statistics: Measures from the adult social care outcomes framework, England: 2025 to 2026",
+          "imageUrl": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png"
+        },
+        {
+          "id": "https://www.gov.uk/government/statistics/announcements/adult-social-care-activity-report-england-2024-to-2025--2",
+          "author": null,
+          "description": "Publication of corrected official statistics in development on adult social care activity including data on requests for support, provision of care services, and reviews of care and support plans.",
+          "link": "https://www.gov.uk/government/statistics/announcements/adult-social-care-activity-report-england-2024-to-2025--2",
+          "publishedOn": "2026-12-22T16:06:05.000Z",
+          "wordCount": 687,
+          "title": "Official Statistics: Adult social care activity report, England: 2024 to 2025",
+          "imageUrl": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png"
+        },
+        {
+          "id": "https://www.gov.uk/government/statistics/announcements/adult-social-care-activity-report-england-2025-to-2026",
+          "author": null,
+          "description": "Official statistics in development on adult social care activity including data on requests for support, provision of care services, and reviews of care and support plans.",
+          "link": "https://www.gov.uk/government/statistics/announcements/adult-social-care-activity-report-england-2025-to-2026",
+          "publishedOn": "2026-12-22T16:04:59.000Z",
+          "wordCount": 783,
+          "title": "Official Statistics: Adult social care activity report, England: 2025 to 2026",
+          "imageUrl": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png"
+        },
+        {
+          "id": "https://www.gov.uk/government/consultations/expanding-access-to-naloxone-supply-and-emergency-use",
+          "author": null,
+          "description": "This consultation seeks views on proposals to make further legislative changes to expand access to take-home naloxone supplies and naloxone for emergency use.",
+          "link": "https://www.gov.uk/government/consultations/expanding-access-to-naloxone-supply-and-emergency-use",
+          "publishedOn": "2026-12-22T16:00:00.000Z",
+          "wordCount": 1524,
+          "title": "Expanding access to naloxone: supply and emergency use",
+          "imageUrl": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png"
+        },
+        {
+          "id": "https://www.gov.uk/government/news/life-saving-overdose-medicine-to-be-available-at-homeless-hostels",
+          "author": null,
+          "description": "Hostels, day centres and outreach teams will be able to supply naloxone without a prescription, with emergency boxes piloted in homelessness hotspots.",
+          "link": "https://www.gov.uk/government/news/life-saving-overdose-medicine-to-be-available-at-homeless-hostels",
+          "publishedOn": "2026-12-22T12:55:40.000Z",
+          "wordCount": 2688,
+          "title": "Life-saving overdose medicine to be available at homeless hostels",
+          "imageUrl": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png"
+        },
+        {
+          "id": "https://www.gov.uk/government/publications/adult-social-care-client-level-data-england-background-quality-and-methodology",
+          "author": null,
+          "description": "How the Department of Health and Social Care (DHSC) puts together the statistics in its quarterly reports.",
+          "link": "https://www.gov.uk/government/publications/adult-social-care-client-level-data-england-background-quality-and-methodology",
+          "publishedOn": "2026-12-22T09:30:05.000Z",
+          "wordCount": 901,
+          "title": "Guidance: Adult social care client level data, England: background quality and methodology",
+          "imageUrl": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png"
+        },
         {
           "id": "https://www.gov.uk/government/publications/menb-vaccination-eligible-residential-further-education-settings",
           "author": null,
