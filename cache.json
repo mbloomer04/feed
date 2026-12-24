@@ -254,26 +254,6 @@
           "wordCount": null,
           "title": "CC-4904 - Active Exploitation of Critical Vulnerability in Drupal Core",
           "imageUrl": null
-        },
-        {
-          "id": "708f744a-04d4-4668-b163-c5a8f6b0bc22",
-          "author": "enquiries@nhsdigital.nhs.uk (NHS Digital)",
-          "description": "Severity: Medium\n Security advisory addresses three critical vulnerabilities that could lead to unauthorised access and arbitrary code execution\n Security advisory addresses three critical vulnerabilities that could lead to unauthorised access and arbitrary code execution\n Updated: 24 Nov 2026",
-          "link": "https://digital.nhs.uk/cyber-alerts/2026/cc-4903",
-          "publishedOn": "2026-11-24T12:41:00.000Z",
-          "wordCount": null,
-          "title": "CC-4903 - Broadcom Releases Security Advisory for Critical Vulnerabilities in VMware vCenter and ESX",
-          "imageUrl": null
-        },
-        {
-          "id": "91745b05-b12f-47a7-afca-5121ed448f59",
-          "author": "enquiries@nhsdigital.nhs.uk (NHS Digital)",
-          "description": "Severity: Medium\n Successful exploitation of CVE-2026-76466 could allow a remote unauthenticated attacker with network access to a Cisco Expressway device to execute arbitrary operating system commands as root\n Successful exploitation of CVE-2026-76466 could allow a remote unauthenticated attacker with network access to a Cisco Expressway device to execute arbitrary operating system commands as root\n Updated: 24 Nov 2026",
-          "link": "https://digital.nhs.uk/cyber-alerts/2026/cc-4902",
-          "publishedOn": "2026-11-24T12:39:00.000Z",
-          "wordCount": null,
-          "title": "CC-4902 - Active Exploitation of Vulnerability in Cisco Expressway Series",
-          "imageUrl": null
         }
       ]
     },
@@ -2118,16 +2098,6 @@
           "wordCount": null,
           "title": "Parents urged to use high street pharmacies to catch up on children’s flu vaccines",
           "imageUrl": null
-        },
-        {
-          "id": "https://www.england.nhs.uk/?p=295994",
-          "author": "jboshell",
-          "description": "Hundreds of thousands of NHS staff will be warned they risk losing their jobs if they snoop on patient records in updated training being rolled out across the health service from this week. The NHS has introduced a zero-tolerance crackdown on staff who inappropriately and unjustifiably access confidential patient information following a string of cases […]",
-          "link": "https://www.england.nhs.uk/2026/11/nhs-rolls-out-new-staff-training-to-crack-down-on-snooping/",
-          "publishedOn": "2026-11-24T00:01:38.000Z",
-          "wordCount": null,
-          "title": "NHS rolls out new staff training to crack down on snooping",
-          "imageUrl": null
         }
       ]
     },
@@ -2136,6 +2106,36 @@
       "feedUrl": "http://www.dh.gov.uk/en/Rss/Rss?Feed=DH_076655",
       "siteUrl": "https://www.gov.uk/government/organisations/department-of-health-and-social-care",
       "articles": [
+        {
+          "id": "https://www.gov.uk/government/statistics/announcements/adult-social-care-client-level-data-england-quarterly-update-to-september-2026",
+          "author": null,
+          "description": "Official statistics in development on insights from client level data from local authorities, including information on assessments and long-term support.",
+          "link": "https://www.gov.uk/government/statistics/announcements/adult-social-care-client-level-data-england-quarterly-update-to-september-2026",
+          "publishedOn": "2026-12-23T12:19:07.000Z",
+          "wordCount": 796,
+          "title": "Official Statistics: Adult social care client level data, England: quarterly update to September 2026",
+          "imageUrl": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png"
+        },
+        {
+          "id": "https://www.gov.uk/government/publications/dhsc-workforce-management-information-november-2026",
+          "author": null,
+          "description": "Reports on departmental staff numbers and costs.",
+          "link": "https://www.gov.uk/government/publications/dhsc-workforce-management-information-november-2026",
+          "publishedOn": "2026-12-23T12:00:01.000Z",
+          "wordCount": 773,
+          "title": "Transparency data: DHSC: workforce management information November 2026",
+          "imageUrl": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png"
+        },
+        {
+          "id": "https://www.gov.uk/government/publications/early-years-digital-device-medical-exemption-template",
+          "author": null,
+          "description": "For medical professionals who need to provide early years educators with an exemption to carry a digital device for medical conditions.",
+          "link": "https://www.gov.uk/government/publications/early-years-digital-device-medical-exemption-template",
+          "publishedOn": "2026-12-23T09:01:17.000Z",
+          "wordCount": 896,
+          "title": "Guidance: Early years digital device medical exemption template",
+          "imageUrl": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png"
+        },
         {
           "id": "https://www.gov.uk/guidance/tobacco-and-vaping-product-vending-machine-ban",
           "author": null,
@@ -3044,56 +3044,6 @@
           "publishedOn": "2026-11-25T00:02:01.000Z",
           "wordCount": 2616,
           "title": "New Chair to lead landmark care worker pay talks",
-          "imageUrl": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png"
-        },
-        {
-          "id": "https://www.gov.uk/government/statistics/announcements/adult-social-care-provider-statistics-england-quarterly-update-to-november-2027",
-          "author": null,
-          "description": "Official statistics on the number of people receiving adult social care services, and information on adult social care settings.",
-          "link": "https://www.gov.uk/government/statistics/announcements/adult-social-care-provider-statistics-england-quarterly-update-to-november-2027",
-          "publishedOn": "2026-11-24T12:04:17.000Z",
-          "wordCount": 670,
-          "title": "Official Statistics: Adult social care provider statistics, England: quarterly update to November 2027",
-          "imageUrl": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png"
-        },
-        {
-          "id": "https://www.gov.uk/government/publications/dhsc-annual-report-and-accounts-2025-to-2026",
-          "author": null,
-          "description": "How the Department of Health and Social Care has funded its activities and used its resources during the financial year 2025 to 2026.",
-          "link": "https://www.gov.uk/government/publications/dhsc-annual-report-and-accounts-2025-to-2026",
-          "publishedOn": "2026-11-24T11:19:35.000Z",
-          "wordCount": 1193,
-          "title": "Corporate report: DHSC annual report and accounts: 2025 to 2026",
-          "imageUrl": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png"
-        },
-        {
-          "id": "https://www.gov.uk/government/publications/ips-for-alcohol-and-drug-dependence-data-linkage-outcomes-2026",
-          "author": null,
-          "description": "Outcomes of the Individual Placement and Support for adults and young people aged 16 years and over in treatment for alcohol and drug dependence in England.",
-          "link": "https://www.gov.uk/government/publications/ips-for-alcohol-and-drug-dependence-data-linkage-outcomes-2026",
-          "publishedOn": "2026-11-24T10:00:04.000Z",
-          "wordCount": 1056,
-          "title": "Research: IPS for alcohol and drug dependence: data linkage outcomes 2026",
-          "imageUrl": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png"
-        },
-        {
-          "id": "https://www.gov.uk/government/consultations/using-dual-energy-x-ray-absorptiometry-dexa-scans-for-non-medical-purposes-as-a-justified-practice",
-          "author": null,
-          "description": "We are seeking views on the potential use of DEXA scans outside of a healthcare pathway.",
-          "link": "https://www.gov.uk/government/consultations/using-dual-energy-x-ray-absorptiometry-dexa-scans-for-non-medical-purposes-as-a-justified-practice",
-          "publishedOn": "2026-11-24T09:51:15.000Z",
-          "wordCount": 1357,
-          "title": "Using dual energy x-ray absorptiometry (DEXA) scans for non-medical purposes as a justified practice",
-          "imageUrl": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png"
-        },
-        {
-          "id": "https://www.gov.uk/government/publications/use-of-dual-energy-x-ray-absorptiometry-dexa-scans-government-position",
-          "author": null,
-          "description": "Sets out the government's current position on the use of DEXA scans in the UK.",
-          "link": "https://www.gov.uk/government/publications/use-of-dual-energy-x-ray-absorptiometry-dexa-scans-government-position",
-          "publishedOn": "2026-11-24T09:50:30.000Z",
-          "wordCount": 946,
-          "title": "Guidance: Use of dual energy x-ray absorptiometry (DEXA) scans: government position",
           "imageUrl": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png"
         }
       ]
