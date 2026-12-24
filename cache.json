@@ -6,6 +6,16 @@
       "siteUrl": "https://digital.nhs.uk/",
       "articles": [
         {
+          "id": "5f9450ef-dbeb-4b0d-bd2a-fd6987b75d05",
+          "author": "enquiries@nhsdigital.nhs.uk (NHS Digital)",
+          "description": "Severity: Medium\n Successful exploitation of CVE-2026-126983 could allow an attacker to forge signed SMB messages, leading to the modification or deletion of files\n Successful exploitation of CVE-2026-126983 could allow an attacker to forge signed SMB messages, leading to the modification or deletion of files\n Updated: 24 Dec 2026",
+          "link": "https://digital.nhs.uk/cyber-alerts/2026/cc-4929",
+          "publishedOn": "2026-12-24T12:56:00.000Z",
+          "wordCount": null,
+          "title": "CC-4929 - Microsoft Releases Security Advisory Addressing Vulnerability in SMB",
+          "imageUrl": null
+        },
+        {
           "id": "2fcf59c5-47fa-4ee9-9da1-7142551a49a0",
           "author": "enquiries@nhsdigital.nhs.uk (NHS Digital)",
           "description": "Severity: High\n Customer systems have been accessed using credentials stolen from an Ivanti ITSM Cloud Breach\n Customer systems have been accessed using credentials stolen from an Ivanti ITSM Cloud Breach\n Updated: 22 Dec 2026",
@@ -1990,6 +2000,16 @@
       "siteUrl": "https://www.england.nhs.uk",
       "articles": [
         {
+          "id": "https://www.england.nhs.uk/?p=297366",
+          "author": "jboshell",
+          "description": "The NHS is ramping up efforts to get more patients who are fit to leave hospital safely home to their families ahead of Christmas. Figures published today show a 9% reduction in the number of patients in hospital with flu compared to the previous week but, at an average of 5,324 patients a day, it […]",
+          "link": "https://www.england.nhs.uk/2026/12/nhs-gears-up-to-send-more-patients-home-for-christmas/",
+          "publishedOn": "2026-12-24T10:36:18.000Z",
+          "wordCount": null,
+          "title": "NHS gears up to send more patients home for Christmas",
+          "imageUrl": null
+        },
+        {
           "id": "https://www.england.nhs.uk/?p=297182",
           "author": "rwootton",
           "description": "Families and friends planning a trip to a Christmas ice rink are being encouraged to take extra care following a sharp rise in the over 60s suffering skating injuries. New analysis from NHS England has identified a 62% increase in the number of cases involving people aged 60 and over, despite the overall number of […]",
@@ -3034,16 +3054,6 @@
           "publishedOn": "2026-11-25T09:41:16.000Z",
           "wordCount": 1546,
           "title": "Guidance: DHSC public appointments: 2026 to 2027",
-          "imageUrl": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png"
-        },
-        {
-          "id": "https://www.gov.uk/government/news/new-chair-to-lead-landmark-care-worker-pay-talks",
-          "author": null,
-          "description": "Next milestone for fair pay agreement for care workers as chair appointed to lead the negotiating body",
-          "link": "https://www.gov.uk/government/news/new-chair-to-lead-landmark-care-worker-pay-talks",
-          "publishedOn": "2026-11-25T00:02:01.000Z",
-          "wordCount": 2616,
-          "title": "New Chair to lead landmark care worker pay talks",
           "imageUrl": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png"
         }
       ]
