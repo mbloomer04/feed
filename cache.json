@@ -254,16 +254,6 @@
           "wordCount": null,
           "title": "CC-4905 - Active Exploitation of Critical Vulnerability in Drupal Core",
           "imageUrl": null
-        },
-        {
-          "id": "d3324e76-ab6e-49a0-a690-e9e93d711edc",
-          "author": "enquiries@nhsdigital.nhs.uk (NHS Digital)",
-          "description": "Severity: Medium\n Successful exploitation of CVE-2026-132165 could allow an unauthenticated attacker to achieve remote code execution in specific conditions\n Successful exploitation of CVE-2026-132165 could allow an unauthenticated attacker to achieve remote code execution in specific conditions\n Updated: 25 Nov 2026",
-          "link": "https://digital.nhs.uk/cyber-alerts/2026/cc-4904",
-          "publishedOn": "2026-11-25T11:45:00.000Z",
-          "wordCount": null,
-          "title": "CC-4904 - Active Exploitation of Critical Vulnerability in Drupal Core",
-          "imageUrl": null
         }
       ]
     },
@@ -3034,16 +3024,6 @@
           "publishedOn": "2026-11-25T15:34:39.000Z",
           "wordCount": 1751,
           "title": "Official Statistics: Adult social care finance report, England: 2025 to 2026",
-          "imageUrl": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png"
-        },
-        {
-          "id": "https://www.gov.uk/government/publications/independent-commission-into-adult-social-care-terms-of-reference",
-          "author": null,
-          "description": "Terms of reference for Baroness Casey's independent commission into adult social care.",
-          "link": "https://www.gov.uk/government/publications/independent-commission-into-adult-social-care-terms-of-reference",
-          "publishedOn": "2026-11-25T14:00:01.000Z",
-          "wordCount": 1097,
-          "title": "Guidance: Independent commission into adult social care: terms of reference",
           "imageUrl": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png"
         }
       ]
