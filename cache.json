@@ -1931,7 +1931,18 @@
       "title": "All Blog Feed",
       "feedUrl": "https://digital.nhs.uk/feed/all-blog-feed.xml",
       "siteUrl": "https://digital.nhs.uk/",
-      "articles": []
+      "articles": [
+        {
+          "id": "c9f8a2bb-e1ca-4cdd-8d48-fe31638b9a63",
+          "author": "enquiries@nhsdigital.nhs.uk (NHS Digital)",
+          "description": "Professor Matthew Sydes, Head of Data-Driven Clinical Trials and Cohorts at NHS England is co-author of new research, which finds that ensuring researchers can analyse data as though it were held in a single location is a key step to faster and more efficient clinical trials. He explains why it is important for the NHS Research Secure Data Environment Network to work towards the expansion of innovative techniques and technologies.",
+          "link": "https://digital.nhs.uk/data-and-information/research-powered-by-data/life-saving-research/blogs/why-linking-data-effectively-is-crucial-for-analysing-clinical-trial-outcomes",
+          "publishedOn": "2026-12-07T14:21:03.000Z",
+          "wordCount": null,
+          "title": "Why linking data effectively is crucial for analysing clinical trial outcomes",
+          "imageUrl": null
+        }
+      ]
     },
     {
       "title": "Transformation Blog Feed",
@@ -2893,66 +2904,6 @@
           "publishedOn": "2026-11-27T11:34:58.000Z",
           "wordCount": 4042,
           "title": "Guidance: Medicines that you cannot export from the UK or hoard",
-          "imageUrl": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png"
-        },
-        {
-          "id": "https://www.gov.uk/government/publications/dhsc-spending-over-25000-june-2026",
-          "author": null,
-          "description": "Reports on departmental spending over £25,000.",
-          "link": "https://www.gov.uk/government/publications/dhsc-spending-over-25000-june-2026",
-          "publishedOn": "2026-11-26T16:00:01.000Z",
-          "wordCount": 751,
-          "title": "Transparency data: DHSC: spending over £25,000, June 2026",
-          "imageUrl": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png"
-        },
-        {
-          "id": "https://www.gov.uk/government/publications/dhsc-spending-over-25000-may-2026",
-          "author": null,
-          "description": "Reports on departmental spending over £25,000.",
-          "link": "https://www.gov.uk/government/publications/dhsc-spending-over-25000-may-2026",
-          "publishedOn": "2026-11-26T16:00:01.000Z",
-          "wordCount": 751,
-          "title": "Transparency data: DHSC: spending over £25,000, May 2026",
-          "imageUrl": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png"
-        },
-        {
-          "id": "https://www.gov.uk/government/publications/dhsc-workforce-management-information-october-2026",
-          "author": null,
-          "description": "Reports on departmental staff numbers and costs.",
-          "link": "https://www.gov.uk/government/publications/dhsc-workforce-management-information-october-2026",
-          "publishedOn": "2026-11-26T16:00:01.000Z",
-          "wordCount": 773,
-          "title": "Transparency data: DHSC: workforce management information October 2026",
-          "imageUrl": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png"
-        },
-        {
-          "id": "https://www.gov.uk/government/publications/dhsc-spending-over-25000-august-2026",
-          "author": null,
-          "description": "Reports on departmental spending over £25,000.",
-          "link": "https://www.gov.uk/government/publications/dhsc-spending-over-25000-august-2026",
-          "publishedOn": "2026-11-26T16:00:01.000Z",
-          "wordCount": 751,
-          "title": "Transparency data: DHSC: spending over £25,000, August 2026",
-          "imageUrl": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png"
-        },
-        {
-          "id": "https://www.gov.uk/government/publications/dhsc-spending-over-500-october-2026",
-          "author": null,
-          "description": "Department of Health and Social Care spending by electronic purchasing card solution (ePCS), over £500.",
-          "link": "https://www.gov.uk/government/publications/dhsc-spending-over-500-october-2026",
-          "publishedOn": "2026-11-26T16:00:01.000Z",
-          "wordCount": 829,
-          "title": "Transparency data: DHSC: spending over £500, October 2026",
-          "imageUrl": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png"
-        },
-        {
-          "id": "https://www.gov.uk/government/publications/dhsc-spending-over-25000-july-2026",
-          "author": null,
-          "description": "Reports on departmental spending over £25,000.",
-          "link": "https://www.gov.uk/government/publications/dhsc-spending-over-25000-july-2026",
-          "publishedOn": "2026-11-26T16:00:01.000Z",
-          "wordCount": 751,
-          "title": "Transparency data: DHSC: spending over £25,000, July 2026",
           "imageUrl": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png"
         }
       ]
