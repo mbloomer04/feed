@@ -2,10 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://mbloomer04.github.io/feed/index.html</id>
     <title>Industry Feed</title>
-    <updated>2026-12-28T20:29:29.388Z</updated>
+    <updated>2026-12-29T03:21:12.384Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://mbloomer04.github.io/feed/index.html"/>
     <link rel="self" href="https://mbloomer04.github.io/feed/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[NHS urges ‘spot the early signs’ of heart attack ahead of expected end-of-year spike]]></title>
+        <id>https://www.england.nhs.uk/?p=297320</id>
+        <link href="https://www.england.nhs.uk/2026/12/nhs-urges-spot-the-early-signs-of-heart-attack-ahead-of-expected-end-of-year-spike/"/>
+        <updated>2026-12-29T00:01:20.000Z</updated>
+        <summary type="html"><![CDATA[Friends and families meeting up over the next few days are being urged to look out for the early signs of a heart attack after new analysis identified an end-of-year spike. NHS England data from the previous two years shows hospital admissions for heart attacks and cardiac arrests increased by almost a fifth during the […]]]></summary>
+        <author>
+            <name>jboshell</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[CC-4929 - Microsoft Releases Security Advisory Addressing Vulnerability in SMB]]></title>
         <id>5f9450ef-dbeb-4b0d-bd2a-fd6987b75d05</id>
