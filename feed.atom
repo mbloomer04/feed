@@ -2,10 +2,46 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://mbloomer04.github.io/feed/index.html</id>
     <title>Industry Feed</title>
-    <updated>2026-12-29T11:53:01.302Z</updated>
+    <updated>2026-12-29T19:27:32.812Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://mbloomer04.github.io/feed/index.html"/>
     <link rel="self" href="https://mbloomer04.github.io/feed/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[CC-4931 - Actively Exploited Critical Vulnerability CVE-2026-160777 in HaloPSA]]></title>
+        <id>d5e7e567-7329-4ce0-a7ca-c0786844215b</id>
+        <link href="https://digital.nhs.uk/cyber-alerts/2026/cc-4931"/>
+        <updated>2026-12-29T13:53:00.000Z</updated>
+        <summary type="html"><![CDATA[Severity: Medium
+ Successful exploitation of CVE-2026-160777 could allow an unauthenticated remote attacker to bypass authentication and execute arbitrary database queries
+ Successful exploitation of CVE-2026-160777 could allow an unauthenticated remote attacker to bypass authentication and execute arbitrary database queries
+ Updated: 29 Dec 2026]]></summary>
+        <author>
+            <name>enquiries@nhsdigital.nhs.uk (NHS Digital)</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[CC-4930 - PaperCut Releases Security Updates Addressing Exploited Chained Vulnerabilities in MF/NG]]></title>
+        <id>548f2fa3-8473-4e1f-a904-8487b525bac7</id>
+        <link href="https://digital.nhs.uk/cyber-alerts/2026/cc-4930"/>
+        <updated>2026-12-29T13:31:00.000Z</updated>
+        <summary type="html"><![CDATA[Severity: Medium
+ PaperCut states attacks chaining up to four vulnerabilities have been observed leading to remote code execution
+ PaperCut states attacks chaining up to four vulnerabilities have been observed leading to remote code execution
+ Updated: 29 Dec 2026]]></summary>
+        <author>
+            <name>enquiries@nhsdigital.nhs.uk (NHS Digital)</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Great British Energy solar panels cut bills for NHS]]></title>
+        <id>https://www.gov.uk/government/news/great-british-energy-solar-panels-cut-bills-for-nhs</id>
+        <link href="https://www.gov.uk/government/news/great-british-energy-solar-panels-cut-bills-for-nhs"/>
+        <updated>2026-12-29T11:51:51.000Z</updated>
+        <summary type="html"><![CDATA[More NHS sites across England to cut bills with Great British Energy solar panels.]]></summary>
+        <author>
+            <name>Department of Health and Social Care - Activity on GOV.UK</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[NHS urges ‘spot the early signs’ of heart attack ahead of expected end-of-year spike]]></title>
         <id>https://www.england.nhs.uk/?p=297320</id>
@@ -1186,16 +1222,6 @@
         <summary type="html"><![CDATA[This consultation seeks views on proposals to enable pharmacist flexibilities when dispensing medicines.]]></summary>
         <author>
             <name>Department of Health and Social Care - Activity on GOV.UK</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[NHS rolls out world-first blood testing for ‘mystery’ cancers]]></title>
-        <id>https://www.england.nhs.uk/?p=296182</id>
-        <link href="https://www.england.nhs.uk/2026/11/nhs-rolls-out-world-first-blood-testing-mystery-cancers/"/>
-        <updated>2026-11-30T00:01:03.000Z</updated>
-        <summary type="html"><![CDATA[Thousands of patients with cancers where the origin of the disease is unknown could benefit from a new genomic blood test to guide their treatment, as part of a world-first NHS programme. The new test can give doctors vital clues about where a patient’s cancer first began and uncover genetic changes that could help match […]]]></summary>
-        <author>
-            <name>Tom W</name>
         </author>
     </entry>
     <entry>

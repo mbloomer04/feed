@@ -6,6 +6,26 @@
       "siteUrl": "https://digital.nhs.uk/",
       "articles": [
         {
+          "id": "d5e7e567-7329-4ce0-a7ca-c0786844215b",
+          "author": "enquiries@nhsdigital.nhs.uk (NHS Digital)",
+          "description": "Severity: Medium\n Successful exploitation of CVE-2026-160777 could allow an unauthenticated remote attacker to bypass authentication and execute arbitrary database queries\n Successful exploitation of CVE-2026-160777 could allow an unauthenticated remote attacker to bypass authentication and execute arbitrary database queries\n Updated: 29 Dec 2026",
+          "link": "https://digital.nhs.uk/cyber-alerts/2026/cc-4931",
+          "publishedOn": "2026-12-29T13:53:00.000Z",
+          "wordCount": null,
+          "title": "CC-4931 - Actively Exploited Critical Vulnerability CVE-2026-160777 in HaloPSA",
+          "imageUrl": null
+        },
+        {
+          "id": "548f2fa3-8473-4e1f-a904-8487b525bac7",
+          "author": "enquiries@nhsdigital.nhs.uk (NHS Digital)",
+          "description": "Severity: Medium\n PaperCut states attacks chaining up to four vulnerabilities have been observed leading to remote code execution\n PaperCut states attacks chaining up to four vulnerabilities have been observed leading to remote code execution\n Updated: 29 Dec 2026",
+          "link": "https://digital.nhs.uk/cyber-alerts/2026/cc-4930",
+          "publishedOn": "2026-12-29T13:31:00.000Z",
+          "wordCount": null,
+          "title": "CC-4930 - PaperCut Releases Security Updates Addressing Exploited Chained Vulnerabilities in MF/NG",
+          "imageUrl": null
+        },
+        {
           "id": "5f9450ef-dbeb-4b0d-bd2a-fd6987b75d05",
           "author": "enquiries@nhsdigital.nhs.uk (NHS Digital)",
           "description": "Severity: Medium\n Successful exploitation of CVE-2026-126983 could allow an attacker to forge signed SMB messages, leading to the modification or deletion of files\n Successful exploitation of CVE-2026-126983 could allow an attacker to forge signed SMB messages, leading to the modification or deletion of files\n Updated: 24 Dec 2026",
@@ -2088,16 +2108,6 @@
           "wordCount": null,
           "title": "NHS A&Es screen 20 million blood tests to uncover thousands of ‘hidden’ HIV and hepatitis cases",
           "imageUrl": null
-        },
-        {
-          "id": "https://www.england.nhs.uk/?p=296182",
-          "author": "Tom W",
-          "description": "Thousands of patients with cancers where the origin of the disease is unknown could benefit from a new genomic blood test to guide their treatment, as part of a world-first NHS programme. The new test can give doctors vital clues about where a patient’s cancer first began and uncover genetic changes that could help match […]",
-          "link": "https://www.england.nhs.uk/2026/11/nhs-rolls-out-world-first-blood-testing-mystery-cancers/",
-          "publishedOn": "2026-11-30T00:01:03.000Z",
-          "wordCount": null,
-          "title": "NHS rolls out world-first blood testing for ‘mystery’ cancers",
-          "imageUrl": null
         }
       ]
     },
@@ -2106,6 +2116,16 @@
       "feedUrl": "http://www.dh.gov.uk/en/Rss/Rss?Feed=DH_076655",
       "siteUrl": "https://www.gov.uk/government/organisations/department-of-health-and-social-care",
       "articles": [
+        {
+          "id": "https://www.gov.uk/government/news/great-british-energy-solar-panels-cut-bills-for-nhs",
+          "author": null,
+          "description": "More NHS sites across England to cut bills with Great British Energy solar panels.",
+          "link": "https://www.gov.uk/government/news/great-british-energy-solar-panels-cut-bills-for-nhs",
+          "publishedOn": "2026-12-29T11:51:51.000Z",
+          "wordCount": 3601,
+          "title": "Great British Energy solar panels cut bills for NHS",
+          "imageUrl": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png"
+        },
         {
           "id": "https://www.gov.uk/government/statistics/announcements/adult-social-care-client-level-data-england-quarterly-update-to-september-2026",
           "author": null,
