@@ -6,6 +6,16 @@
       "siteUrl": "https://digital.nhs.uk/",
       "articles": [
         {
+          "id": "2575df47-250f-47a4-826c-ef50cefd6079",
+          "author": "enquiries@nhsdigital.nhs.uk (NHS Digital)",
+          "description": "Severity: High\n A breach of CEM Cloud Service has led to the theft of customer details including credentials, tokens, certificates and keys configured in the service\n A breach of CEM Cloud Service has led to the theft of customer details including credentials, tokens, certificates and keys configured in the service\n Updated: 30 Dec 2026",
+          "link": "https://digital.nhs.uk/cyber-alerts/2026/cc-4932",
+          "publishedOn": "2026-12-30T12:38:00.000Z",
+          "wordCount": null,
+          "title": "CC-4932 - Compromise of Citrix Endpoint Management (CEM) Cloud Service",
+          "imageUrl": null
+        },
+        {
           "id": "d5e7e567-7329-4ce0-a7ca-c0786844215b",
           "author": "enquiries@nhsdigital.nhs.uk (NHS Digital)",
           "description": "Severity: Medium\n Successful exploitation of CVE-2026-160777 could allow an unauthenticated remote attacker to bypass authentication and execute arbitrary database queries\n Successful exploitation of CVE-2026-160777 could allow an unauthenticated remote attacker to bypass authentication and execute arbitrary database queries\n Updated: 29 Dec 2026",
@@ -2117,16 +2127,6 @@
           "publishedOn": "2026-12-03T10:16:55.000Z",
           "wordCount": null,
           "title": "Early flu surge sees record cases as NHS urges people to get vaccinated",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.england.nhs.uk/?p=296324",
-          "author": "jboshell",
-          "description": "Thousands of patients living with ‘hidden’ HIV or hepatitis have been identified and offered potentially life-saving treatment, thanks to a major new NHS programme to screen anyone having a routine blood test in A&E. New NHS data published today shows nearly 17,500 new cases of HIV and hepatitis B or C have been found in […]",
-          "link": "https://www.england.nhs.uk/2026/12/nhs-aes-screen-20-million-blood-tests-to-uncover-thousands-of-hidden-hiv-and-hepatitis-cases/",
-          "publishedOn": "2026-12-01T00:01:34.000Z",
-          "wordCount": null,
-          "title": "NHS A&Es screen 20 million blood tests to uncover thousands of ‘hidden’ HIV and hepatitis cases",
           "imageUrl": null
         }
       ]

@@ -2,10 +2,23 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://mbloomer04.github.io/feed/index.html</id>
     <title>Industry Feed</title>
-    <updated>2026-12-30T08:51:24.545Z</updated>
+    <updated>2026-12-30T16:43:10.950Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://mbloomer04.github.io/feed/index.html"/>
     <link rel="self" href="https://mbloomer04.github.io/feed/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[CC-4932 - Compromise of Citrix Endpoint Management (CEM) Cloud Service]]></title>
+        <id>2575df47-250f-47a4-826c-ef50cefd6079</id>
+        <link href="https://digital.nhs.uk/cyber-alerts/2026/cc-4932"/>
+        <updated>2026-12-30T12:38:00.000Z</updated>
+        <summary type="html"><![CDATA[Severity: High
+ A breach of CEM Cloud Service has led to the theft of customer details including credentials, tokens, certificates and keys configured in the service
+ A breach of CEM Cloud Service has led to the theft of customer details including credentials, tokens, certificates and keys configured in the service
+ Updated: 30 Dec 2026]]></summary>
+        <author>
+            <name>enquiries@nhsdigital.nhs.uk (NHS Digital)</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Thousands set to benefit from new NHS-funded specialist problem gambling support]]></title>
         <id>https://www.england.nhs.uk/?p=297372</id>
@@ -1222,16 +1235,6 @@
         <summary type="html"><![CDATA[How to deliver interventions to reduce health and social harms associated with a person's alcohol use. This includes assessing, planning and monitoring gradual alcohol reduction, and providing alcohol harm reduction advice across healthcare settings.]]></summary>
         <author>
             <name>Department of Health and Social Care - Activity on GOV.UK</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[NHS A&Es screen 20 million blood tests to uncover thousands of ‘hidden’ HIV and hepatitis cases]]></title>
-        <id>https://www.england.nhs.uk/?p=296324</id>
-        <link href="https://www.england.nhs.uk/2026/12/nhs-aes-screen-20-million-blood-tests-to-uncover-thousands-of-hidden-hiv-and-hepatitis-cases/"/>
-        <updated>2026-12-01T00:01:34.000Z</updated>
-        <summary type="html"><![CDATA[Thousands of patients living with ‘hidden’ HIV or hepatitis have been identified and offered potentially life-saving treatment, thanks to a major new NHS programme to screen anyone having a routine blood test in A&E. New NHS data published today shows nearly 17,500 new cases of HIV and hepatitis B or C have been found in […]]]></summary>
-        <author>
-            <name>jboshell</name>
         </author>
     </entry>
     <entry>
