@@ -2,10 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://mbloomer04.github.io/feed/index.html</id>
     <title>Industry Feed</title>
-    <updated>2026-12-30T16:43:10.950Z</updated>
+    <updated>2026-12-30T22:36:12.204Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://mbloomer04.github.io/feed/index.html"/>
     <link rel="self" href="https://mbloomer04.github.io/feed/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[Transparency data: New Year Honours 2027: Ambulance Service list]]></title>
+        <id>https://www.gov.uk/government/publications/new-year-honours-2027-ambulance-service-list</id>
+        <link href="https://www.gov.uk/government/publications/new-year-honours-2027-ambulance-service-list"/>
+        <updated>2026-12-30T22:30:00.000Z</updated>
+        <summary type="html"><![CDATA[Recipients of the King's Ambulance Service Medal 2027.]]></summary>
+        <author>
+            <name>Department of Health and Social Care - Activity on GOV.UK</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[CC-4932 - Compromise of Citrix Endpoint Management (CEM) Cloud Service]]></title>
         <id>2575df47-250f-47a4-826c-ef50cefd6079</id>
@@ -1213,26 +1223,6 @@
         <link href="https://www.gov.uk/government/consultations/mandatory-supply-disruption-reporting-for-medical-devices"/>
         <updated>2026-12-02T10:00:00.000Z</updated>
         <summary type="html"><![CDATA[We are seeking views on reporting medical device supply disruption.]]></summary>
-        <author>
-            <name>Department of Health and Social Care - Activity on GOV.UK</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Clinical guidelines for alcohol treatment]]></title>
-        <id>https://www.gov.uk/guidance/clinical-guidelines-for-alcohol-treatment</id>
-        <link href="https://www.gov.uk/guidance/clinical-guidelines-for-alcohol-treatment"/>
-        <updated>2026-12-01T10:28:04.000Z</updated>
-        <summary type="html"><![CDATA[UK clinical guidelines recommending interventions for people with harmful patterns of drinking and alcohol dependence, supporting and promoting good practice.]]></summary>
-        <author>
-            <name>Department of Health and Social Care - Activity on GOV.UK</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[8. Harm reduction]]></title>
-        <id>https://www.gov.uk/guidance/clinical-guidelines-for-alcohol-treatment/8-harm-reduction</id>
-        <link href="https://www.gov.uk/guidance/clinical-guidelines-for-alcohol-treatment/8-harm-reduction"/>
-        <updated>2026-12-01T10:28:04.000Z</updated>
-        <summary type="html"><![CDATA[How to deliver interventions to reduce health and social harms associated with a person's alcohol use. This includes assessing, planning and monitoring gradual alcohol reduction, and providing alcohol harm reduction advice across healthcare settings.]]></summary>
         <author>
             <name>Department of Health and Social Care - Activity on GOV.UK</name>
         </author>

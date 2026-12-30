@@ -2137,6 +2137,16 @@
       "siteUrl": "https://www.gov.uk/government/organisations/department-of-health-and-social-care",
       "articles": [
         {
+          "id": "https://www.gov.uk/government/publications/new-year-honours-2027-ambulance-service-list",
+          "author": null,
+          "description": "Recipients of the King's Ambulance Service Medal 2027.",
+          "link": "https://www.gov.uk/government/publications/new-year-honours-2027-ambulance-service-list",
+          "publishedOn": "2026-12-30T22:30:00.000Z",
+          "wordCount": 760,
+          "title": "Transparency data: New Year Honours 2027: Ambulance Service list",
+          "imageUrl": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png"
+        },
+        {
           "id": "https://www.gov.uk/government/news/great-british-energy-solar-panels-cut-bills-for-nhs",
           "author": null,
           "description": "More NHS sites across England to cut bills with Great British Energy solar panels.",
@@ -2864,26 +2874,6 @@
           "publishedOn": "2026-12-02T10:00:00.000Z",
           "wordCount": 970,
           "title": "Mandatory supply disruption reporting for medical devices",
-          "imageUrl": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png"
-        },
-        {
-          "id": "https://www.gov.uk/guidance/clinical-guidelines-for-alcohol-treatment",
-          "author": null,
-          "description": "UK clinical guidelines recommending interventions for people with harmful patterns of drinking and alcohol dependence, supporting and promoting good practice.",
-          "link": "https://www.gov.uk/guidance/clinical-guidelines-for-alcohol-treatment",
-          "publishedOn": "2026-12-01T10:28:04.000Z",
-          "wordCount": 2045,
-          "title": "Clinical guidelines for alcohol treatment",
-          "imageUrl": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png"
-        },
-        {
-          "id": "https://www.gov.uk/guidance/clinical-guidelines-for-alcohol-treatment/8-harm-reduction",
-          "author": null,
-          "description": "How to deliver interventions to reduce health and social harms associated with a person's alcohol use. This includes assessing, planning and monitoring gradual alcohol reduction, and providing alcohol harm reduction advice across healthcare settings.",
-          "link": "https://www.gov.uk/guidance/clinical-guidelines-for-alcohol-treatment/8-harm-reduction",
-          "publishedOn": "2026-12-01T10:28:04.000Z",
-          "wordCount": 10286,
-          "title": "8. Harm reduction",
           "imageUrl": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png"
         }
       ]
