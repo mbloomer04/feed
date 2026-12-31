@@ -2137,6 +2137,36 @@
       "siteUrl": "https://www.gov.uk/government/organisations/department-of-health-and-social-care",
       "articles": [
         {
+          "id": "https://www.gov.uk/government/publications/provisional-list-of-nhs-abortion-clinics-and-hospitals-in-england-2026",
+          "author": null,
+          "description": "This publication contains a provisional list of NHS abortion clinics and hospitals in England.",
+          "link": "https://www.gov.uk/government/publications/provisional-list-of-nhs-abortion-clinics-and-hospitals-in-england-2026",
+          "publishedOn": "2026-12-31T10:00:01.000Z",
+          "wordCount": 912,
+          "title": "Guidance: Provisional list of NHS abortion clinics and hospitals in England, 2026",
+          "imageUrl": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png"
+        },
+        {
+          "id": "https://www.gov.uk/government/publications/provisional-list-of-abortion-clinics-and-hospitals-in-wales-2026",
+          "author": null,
+          "description": "This publication contains a provisional list of abortion clinics and hospitals in Wales.",
+          "link": "https://www.gov.uk/government/publications/provisional-list-of-abortion-clinics-and-hospitals-in-wales-2026",
+          "publishedOn": "2026-12-31T10:00:01.000Z",
+          "wordCount": 937,
+          "title": "Guidance: Provisional list of abortion clinics and hospitals in Wales, 2026",
+          "imageUrl": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png"
+        },
+        {
+          "id": "https://www.gov.uk/government/publications/clinics-authorised-to-carry-out-abortions",
+          "author": null,
+          "description": "Information about independent clinics and hospitals that are approved to carry out abortions.",
+          "link": "https://www.gov.uk/government/publications/clinics-authorised-to-carry-out-abortions",
+          "publishedOn": "2026-12-31T10:00:01.000Z",
+          "wordCount": 1288,
+          "title": "Guidance: Independent clinics approved to carry out abortions in England",
+          "imageUrl": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png"
+        },
+        {
           "id": "https://www.gov.uk/government/publications/new-year-honours-2027-ambulance-service-list",
           "author": null,
           "description": "Recipients of the King's Ambulance Service Medal 2027.",
