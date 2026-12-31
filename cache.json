@@ -6,6 +6,16 @@
       "siteUrl": "https://digital.nhs.uk/",
       "articles": [
         {
+          "id": "bc89356d-b52d-4022-9460-0fe6f35ae2cf",
+          "author": "enquiries@nhsdigital.nhs.uk (NHS Digital)",
+          "description": "Severity: Medium\n Security advisory includes the exploited vulnerability CVE-2026-149566 affecting VMware vCenter Server and 12 other vulnerabilities\n Security advisory includes the exploited vulnerability CVE-2026-149566 affecting VMware vCenter Server and 12 other vulnerabilities\n Updated: 31 Dec 2026",
+          "link": "https://digital.nhs.uk/cyber-alerts/2026/cc-4933",
+          "publishedOn": "2026-12-31T13:06:00.000Z",
+          "wordCount": null,
+          "title": "CC-4933 - Broadcom Releases Security Updates for Multiple VMware Products",
+          "imageUrl": null
+        },
+        {
           "id": "2575df47-250f-47a4-826c-ef50cefd6079",
           "author": "enquiries@nhsdigital.nhs.uk (NHS Digital)",
           "description": "Severity: High\n A breach of CEM Cloud Service has led to the theft of customer details including credentials, tokens, certificates and keys configured in the service\n A breach of CEM Cloud Service has led to the theft of customer details including credentials, tokens, certificates and keys configured in the service\n Updated: 30 Dec 2026",
@@ -2010,6 +2020,16 @@
       "siteUrl": "https://www.england.nhs.uk",
       "articles": [
         {
+          "id": "https://www.england.nhs.uk/?p=297386",
+          "author": "nowen",
+          "description": "Thousands fewer patients were in hospital over Christmas week as NHS staff pulled out all the stops to get people safely home to their families, despite significant pressure from flu and COVID. Figures published today show an average of 90,092 patients were in general and acute hospital beds each day last week – down more […]",
+          "link": "https://www.england.nhs.uk/2026/12/thousands-fewer-patients-in-hospital-over-christmas-despite-winter-pressures/",
+          "publishedOn": "2026-12-31T10:30:58.000Z",
+          "wordCount": null,
+          "title": "Thousands fewer patients in hospital over Christmas despite winter pressures",
+          "imageUrl": null
+        },
+        {
           "id": "https://www.england.nhs.uk/?p=297372",
           "author": "nowen",
           "description": "Women, sportspeople and those with poor mental health are among thousands of people affected by problem gambling set to benefit from new NHS-funded specialist support. A £20 million NHS funding package will support 25 voluntary and community organisations to expand their services and treatment for people experiencing gambling-related harm, helping more people access support which […]",
@@ -2136,6 +2156,16 @@
       "feedUrl": "http://www.dh.gov.uk/en/Rss/Rss?Feed=DH_076655",
       "siteUrl": "https://www.gov.uk/government/organisations/department-of-health-and-social-care",
       "articles": [
+        {
+          "id": "https://www.gov.uk/government/publications/life-sciences-healthcare-goals",
+          "author": null,
+          "description": "The Healthcare Goals programme brings together industry, academia, the third sector and the NHS to tackle healthcare challenges such as dementia, cancer, mental health, obesity and addiction.",
+          "link": "https://www.gov.uk/government/publications/life-sciences-healthcare-goals",
+          "publishedOn": "2026-12-31T15:43:28.000Z",
+          "wordCount": 1269,
+          "title": "Notice: Life Sciences Healthcare Goals",
+          "imageUrl": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png"
+        },
         {
           "id": "https://www.gov.uk/government/publications/provisional-list-of-nhs-abortion-clinics-and-hospitals-in-england-2026",
           "author": null,
