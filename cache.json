@@ -2137,6 +2137,16 @@
       "siteUrl": "https://www.gov.uk/government/organisations/department-of-health-and-social-care",
       "articles": [
         {
+          "id": "https://www.gov.uk/government/speeches/a-very-hopeful-day-a-smoke-free-generation",
+          "author": null,
+          "description": "Professor Chris Whitty writes for The Times on the landmark legislation meaning anyone born on or after 1 January 2009 can never legally be sold tobacco",
+          "link": "https://www.gov.uk/government/speeches/a-very-hopeful-day-a-smoke-free-generation",
+          "publishedOn": "2027-01-01T11:02:03.000Z",
+          "wordCount": 1725,
+          "title": "A very hopeful day- a smoke-free generation",
+          "imageUrl": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png"
+        },
+        {
           "id": "https://www.gov.uk/government/news/historic-day-in-fight-against-harms-of-smoking",
           "author": null,
           "description": "Landmark law to create the country’s first smoke-free generation takes effect on 1 January 2027.",
@@ -2874,16 +2884,6 @@
           "publishedOn": "2026-12-03T09:30:02.000Z",
           "wordCount": 1041,
           "title": "Guidance: Event healthcare standard",
-          "imageUrl": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png"
-        },
-        {
-          "id": "https://www.gov.uk/government/news/flu-hospitalisations-almost-double",
-          "author": null,
-          "description": "Flu hospital admissions up nearly 80% in a week as NHS prepares for winter pressures",
-          "link": "https://www.gov.uk/government/news/flu-hospitalisations-almost-double",
-          "publishedOn": "2026-12-02T22:30:02.000Z",
-          "wordCount": 2270,
-          "title": "Flu hospitalisations almost double",
           "imageUrl": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png"
         }
       ]

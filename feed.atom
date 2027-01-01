@@ -2,10 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://mbloomer04.github.io/feed/index.html</id>
     <title>Industry Feed</title>
-    <updated>2027-01-01T09:04:17.269Z</updated>
+    <updated>2027-01-01T17:50:47.701Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://mbloomer04.github.io/feed/index.html"/>
     <link rel="self" href="https://mbloomer04.github.io/feed/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[A very hopeful day- a smoke-free generation]]></title>
+        <id>https://www.gov.uk/government/speeches/a-very-hopeful-day-a-smoke-free-generation</id>
+        <link href="https://www.gov.uk/government/speeches/a-very-hopeful-day-a-smoke-free-generation"/>
+        <updated>2027-01-01T11:02:03.000Z</updated>
+        <summary type="html"><![CDATA[Professor Chris Whitty writes for The Times on the landmark legislation meaning anyone born on or after 1 January 2009 can never legally be sold tobacco]]></summary>
+        <author>
+            <name>Department of Health and Social Care - Activity on GOV.UK</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Historic day in fight against harms of smoking]]></title>
         <id>https://www.gov.uk/government/news/historic-day-in-fight-against-harms-of-smoking</id>
@@ -1220,16 +1230,6 @@
         <link href="https://www.gov.uk/government/publications/event-healthcare-standard"/>
         <updated>2026-12-03T09:30:02.000Z</updated>
         <summary type="html"><![CDATA[Guidance to help event organisers and medical providers plan safe, proportionate healthcare based on an event’s size, nature and risks.]]></summary>
-        <author>
-            <name>Department of Health and Social Care - Activity on GOV.UK</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Flu hospitalisations almost double]]></title>
-        <id>https://www.gov.uk/government/news/flu-hospitalisations-almost-double</id>
-        <link href="https://www.gov.uk/government/news/flu-hospitalisations-almost-double"/>
-        <updated>2026-12-02T22:30:02.000Z</updated>
-        <summary type="html"><![CDATA[Flu hospital admissions up nearly 80% in a week as NHS prepares for winter pressures]]></summary>
         <author>
             <name>Department of Health and Social Care - Activity on GOV.UK</name>
         </author>
