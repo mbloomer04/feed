@@ -2157,6 +2157,16 @@
       "siteUrl": "https://www.gov.uk/government/organisations/department-of-health-and-social-care",
       "articles": [
         {
+          "id": "https://www.gov.uk/government/news/historic-day-in-fight-against-harms-of-smoking",
+          "author": null,
+          "description": "Landmark law to create the country’s first smoke-free generation takes effect on 1 January 2027.",
+          "link": "https://www.gov.uk/government/news/historic-day-in-fight-against-harms-of-smoking",
+          "publishedOn": "2027-01-01T00:01:08.000Z",
+          "wordCount": 6262,
+          "title": "Historic day in fight against harms of smoking",
+          "imageUrl": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png"
+        },
+        {
           "id": "https://www.gov.uk/government/publications/life-sciences-healthcare-goals",
           "author": null,
           "description": "The Healthcare Goals programme brings together industry, academia, the third sector and the NHS to tackle healthcare challenges such as dementia, cancer, mental health, obesity and addiction.",
@@ -2904,36 +2914,6 @@
           "publishedOn": "2026-12-02T17:18:55.000Z",
           "wordCount": 975,
           "title": "Guidance: Pandemic preparedness, prevention and response: health and care research and development framework",
-          "imageUrl": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png"
-        },
-        {
-          "id": "https://www.gov.uk/government/publications/nhs-injury-costs-recovery-scheme-april-2026-to-march-2027",
-          "author": null,
-          "description": "Data on the funds collected by the Compensation Recovery Unit and funds paid to the NHS.",
-          "link": "https://www.gov.uk/government/publications/nhs-injury-costs-recovery-scheme-april-2026-to-march-2027",
-          "publishedOn": "2026-12-02T12:40:45.000Z",
-          "wordCount": 996,
-          "title": "Transparency data: NHS injury costs recovery scheme: April 2026 to March 2027",
-          "imageUrl": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png"
-        },
-        {
-          "id": "https://www.gov.uk/government/news/new-rules-to-tackle-medical-device-shortages",
-          "author": null,
-          "description": "The government is seeking views on plans to require manufacturers to give earlier warning of medical device shortages in Great Britain to help protect patients.",
-          "link": "https://www.gov.uk/government/news/new-rules-to-tackle-medical-device-shortages",
-          "publishedOn": "2026-12-02T11:30:24.000Z",
-          "wordCount": 2037,
-          "title": "New rules to tackle medical device shortages",
-          "imageUrl": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png"
-        },
-        {
-          "id": "https://www.gov.uk/government/consultations/mandatory-supply-disruption-reporting-for-medical-devices",
-          "author": null,
-          "description": "We are seeking views on reporting medical device supply disruption.",
-          "link": "https://www.gov.uk/government/consultations/mandatory-supply-disruption-reporting-for-medical-devices",
-          "publishedOn": "2026-12-02T10:00:00.000Z",
-          "wordCount": 970,
-          "title": "Mandatory supply disruption reporting for medical devices",
           "imageUrl": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png"
         }
       ]
