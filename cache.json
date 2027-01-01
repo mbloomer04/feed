@@ -264,26 +264,6 @@
           "wordCount": null,
           "title": "CC-4908 - Active Exploitation of Vulnerabilities in Mitel MiCollab and MiVoice Business Solution Virtual Instance",
           "imageUrl": null
-        },
-        {
-          "id": "6ce74848-ed3e-495f-9c82-04eeac6f6c7b",
-          "author": "enquiries@nhsdigital.nhs.uk (NHS Digital)",
-          "description": "Severity: Medium\n Successful exploitation could allow an attacker to execute arbitrary scripts, obtain credentials, or impersonate a server in NextGen Healthcare Mirth Connect, Open Integration Engine, and Innovar Healthcare BridgeLink products\n Successful exploitation could allow an attacker to execute arbitrary scripts, obtain credentials, or impersonate a server in NextGen Healthcare Mirth Connect, Open Integration Engine, and Innovar Healthcare BridgeLink products\n Updated: 02 Dec 2026",
-          "link": "https://digital.nhs.uk/cyber-alerts/2026/cc-4907",
-          "publishedOn": "2026-12-02T15:37:00.000Z",
-          "wordCount": null,
-          "title": "CC-4907 - NextGen Healthcare Mirth Connect Vulnerabilities",
-          "imageUrl": null
-        },
-        {
-          "id": "13632cc2-fd8a-44e1-bb9e-b354e608c320",
-          "author": "enquiries@nhsdigital.nhs.uk (NHS Digital)",
-          "description": "Severity: Medium\n Successful exploitation of CVE-2026-125812 could allow an unauthenticated remote attacker to execute arbitrary PHP code on the affected server\n Successful exploitation of CVE-2026-125812 could allow an unauthenticated remote attacker to execute arbitrary PHP code on the affected server\n Updated: 02 Dec 2026",
-          "link": "https://digital.nhs.uk/cyber-alerts/2026/cc-4906",
-          "publishedOn": "2026-12-02T15:20:00.000Z",
-          "wordCount": null,
-          "title": "CC-4906 - Critical Vulnerability in WordPress WP Rocket Plugin Under Active Exploitation",
-          "imageUrl": null
         }
       ]
     },
@@ -2904,16 +2884,6 @@
           "publishedOn": "2026-12-02T22:30:02.000Z",
           "wordCount": 2270,
           "title": "Flu hospitalisations almost double",
-          "imageUrl": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png"
-        },
-        {
-          "id": "https://www.gov.uk/government/publications/pandemic-preparedness-prevention-and-response-health-and-care-research-and-development-framework",
-          "author": null,
-          "description": "UK government’s approach to research funding for new, emerging and escalating infectious disease threats.",
-          "link": "https://www.gov.uk/government/publications/pandemic-preparedness-prevention-and-response-health-and-care-research-and-development-framework",
-          "publishedOn": "2026-12-02T17:18:55.000Z",
-          "wordCount": 975,
-          "title": "Guidance: Pandemic preparedness, prevention and response: health and care research and development framework",
           "imageUrl": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png"
         }
       ]

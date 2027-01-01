@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://mbloomer04.github.io/feed/index.html</id>
     <title>Industry Feed</title>
-    <updated>2027-01-01T01:03:03.017Z</updated>
+    <updated>2027-01-01T09:04:17.269Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://mbloomer04.github.io/feed/index.html"/>
     <link rel="self" href="https://mbloomer04.github.io/feed/feed.atom"/>
@@ -1232,42 +1232,6 @@
         <summary type="html"><![CDATA[Flu hospital admissions up nearly 80% in a week as NHS prepares for winter pressures]]></summary>
         <author>
             <name>Department of Health and Social Care - Activity on GOV.UK</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Guidance: Pandemic preparedness, prevention and response: health and care research and development framework]]></title>
-        <id>https://www.gov.uk/government/publications/pandemic-preparedness-prevention-and-response-health-and-care-research-and-development-framework</id>
-        <link href="https://www.gov.uk/government/publications/pandemic-preparedness-prevention-and-response-health-and-care-research-and-development-framework"/>
-        <updated>2026-12-02T17:18:55.000Z</updated>
-        <summary type="html"><![CDATA[UK government’s approach to research funding for new, emerging and escalating infectious disease threats.]]></summary>
-        <author>
-            <name>Department of Health and Social Care - Activity on GOV.UK</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[CC-4907 - NextGen Healthcare Mirth Connect Vulnerabilities]]></title>
-        <id>6ce74848-ed3e-495f-9c82-04eeac6f6c7b</id>
-        <link href="https://digital.nhs.uk/cyber-alerts/2026/cc-4907"/>
-        <updated>2026-12-02T15:37:00.000Z</updated>
-        <summary type="html"><![CDATA[Severity: Medium
- Successful exploitation could allow an attacker to execute arbitrary scripts, obtain credentials, or impersonate a server in NextGen Healthcare Mirth Connect, Open Integration Engine, and Innovar Healthcare BridgeLink products
- Successful exploitation could allow an attacker to execute arbitrary scripts, obtain credentials, or impersonate a server in NextGen Healthcare Mirth Connect, Open Integration Engine, and Innovar Healthcare BridgeLink products
- Updated: 02 Dec 2026]]></summary>
-        <author>
-            <name>enquiries@nhsdigital.nhs.uk (NHS Digital)</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[CC-4906 - Critical Vulnerability in WordPress WP Rocket Plugin Under Active Exploitation]]></title>
-        <id>13632cc2-fd8a-44e1-bb9e-b354e608c320</id>
-        <link href="https://digital.nhs.uk/cyber-alerts/2026/cc-4906"/>
-        <updated>2026-12-02T15:20:00.000Z</updated>
-        <summary type="html"><![CDATA[Severity: Medium
- Successful exploitation of CVE-2026-125812 could allow an unauthenticated remote attacker to execute arbitrary PHP code on the affected server
- Successful exploitation of CVE-2026-125812 could allow an unauthenticated remote attacker to execute arbitrary PHP code on the affected server
- Updated: 02 Dec 2026]]></summary>
-        <author>
-            <name>enquiries@nhsdigital.nhs.uk (NHS Digital)</name>
         </author>
     </entry>
     <entry>
